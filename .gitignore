@@ -1,0 +1,28 @@
+# secrets
+.env
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# pycharm
+.idea/
+
+# logs
+logs/*.log
+
+# scrapers debug and raw data
+data/raw_html/
+data/raw_json/
+
+# scrapers cache
+data/parsed_data/
+
+# jupyter & Data Scince EDA
+.ipynb_checkpoints/
+notebooks/EDA_data_science/assets/*.png
+notebooks/EDA_data_science/linkedin_photos/
