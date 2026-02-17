@@ -225,7 +225,7 @@ def plot_aws_ecosystem_distribution(data_clean, min_threshold=5.0):
         plot_bgcolor='white',
         width=1000,
         height=600,
-        margin=dict(l=20, r=80, t=100, b=20),
+        margin=dict(l=20, r=80, t=100, b=40),
         yaxis=dict(
             showgrid=False,
             showline=False,

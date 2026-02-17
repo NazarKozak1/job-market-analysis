@@ -43,7 +43,7 @@ def apply_common_layout(fig, title, subtitle, sample_size, custom_annotation=Fal
         fig.add_annotation(
             text=f"Based on analysis on {sample_size} job positions",
             xref="paper", yref="paper",
-            x=0, y=-0.2,
+            x=0, y=-0.15,
             showarrow=False,
             font=dict(size=12, color=THEME['annotation_text']),
             xanchor='left'
