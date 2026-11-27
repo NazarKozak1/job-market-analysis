@@ -19,27 +19,21 @@ class RemoteokCollector(BaseCollector):
 
     def __init__(
             self,
-            key_words: str,
-            data_dir: Path,
+            keywords: str,
             use_cache: bool = False,
             raw_dir: Optional[Path] = None,
             save_raw_html: bool = False
     ):
-
-        safe_keywords = key_words.replace(" ", "_")
-        cache_file = data_dir / f"remoteok_{safe_keywords}.json"
-
         super().__init__(
-            cached_file=cache_file,
+            keywords=keywords,
             use_cache=use_cache,
             raw_dir=raw_dir
         )
 
-        self.key_words = key_words
         self.save_raw_html = save_raw_html
 
         base_url = "https://remoteok.com/"
-        processed_keywords = key_words.lower().replace(" ", "%20")
+        processed_keywords = keywords.lower().replace(" ", "%20")
         self.url = f"{base_url}?search={processed_keywords}"
 
 
@@ -153,8 +147,7 @@ if __name__ == "__main__":
     setup_logging()
 
     rCol = RemoteokCollector(
-        key_words="Data Scientist",
-        data_dir=Path("../../data/parsed_data/remoteok"),
+        keywords="Data Scientist",
         raw_dir=Path("../../data/raw_html/remoteok"),
     )
 

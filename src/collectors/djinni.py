@@ -16,27 +16,19 @@ class DjinniCollector(BaseCollector):
 
     def __init__(
             self,
-            key_words: str,
-            data_dir: Path,
+            keywords: str,
             use_cache: bool = False,
             raw_dir: Optional[Path] = None,
     ):
-
-        safe_keywords = key_words.replace(" ", "_")
-        cache_file = data_dir / f"djinni_{safe_keywords}.json"
-
-
         super().__init__(
-            cached_file=cache_file,
+            keywords=keywords,
             use_cache=use_cache,
             raw_dir=raw_dir
         )
 
-        self.key_words = key_words
-
         # URL Setup
         base_url = "https://djinni.co"
-        processed_keywords = key_words.lower().replace(" ", "%20")
+        processed_keywords = keywords.lower().replace(" ", "%20")
         self.base_url = base_url
         self.processed_url = f"{self.base_url}/jobs/?all_keywords={processed_keywords}"
 
@@ -147,8 +139,7 @@ if __name__ == "__main__":
     setup_logging()
 
     dCol = DjinniCollector(
-        key_words="Data Science",
-        data_dir=Path("../../data/parsed_data/djinni"),
+        keywords="Data Science",
         #raw_dir=Path("../../data/raw_html/djinni"),
     )
 

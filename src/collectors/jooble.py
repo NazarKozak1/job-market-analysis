@@ -18,23 +18,17 @@ class JoobleCollector(BaseCollector):
 
     def __init__(
         self,
-        key_words: str,
-        data_dir: Path,
+        keywords: str,
         use_cache: bool = False,
         raw_dir: Optional[Path] = None,
         max_iter: Optional[int] = None
     ):
-
-        safe_keywords = key_words.replace(" ", "_")
-        cache_file = data_dir / f"jooble_{safe_keywords}.json"
-
         super().__init__(
-            cached_file=cache_file,
+            keywords=keywords,
             use_cache=use_cache,
             raw_dir=raw_dir
         )
 
-        self.key_words = key_words
         self.max_iter = max_iter
         self.api_url = 'https://ua.jooble.org/api/{}'
         self._page = None
@@ -120,7 +114,7 @@ class JoobleCollector(BaseCollector):
         final_result = []
         while True:
             payload = {
-                "keywords": self.key_words,
+                "keywords": self.keywords,
                 "page": page,
             }
 
@@ -172,8 +166,7 @@ if __name__ == "__main__":
     setup_logging()
 
     jCol = JoobleCollector(
-        key_words="Data Scientist",
-        data_dir=Path("../../data/parsed_data/jooble"),
+        keywords="Data Scientist",
         raw_dir=Path("../../data/raw_json/jooble/"),
         max_iter=1,
     )

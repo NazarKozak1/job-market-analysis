@@ -1,18 +1,16 @@
 # src/main.py
-from pathlib import Path
-import os
 import logging
+from src.config import ROOT_DIR
 from src.utils.logger import setup_logging
 from collectors import DjinniCollector, RemoteokCollector, JoobleCollector
 from  data_transformers import JobPreprocessor, JobFeatureExtractor
 from copy import deepcopy
 from src.utils.io import save_json
+from src.utils.safe_file_naming import safe_filename
 from tqdm import tqdm
 from typing import List, Dict, Any
 
 
-ROOT_DIR = Path(__file__).parent.parent.resolve()
-PARSED_DATA_DIR = ROOT_DIR / "data" / "parsed_data"
 RESULTS_DIR = ROOT_DIR / "data" / "results"
 LOG_PATH = ROOT_DIR / "logs" / "extracter_debug.log"
 SEARCH_QUERY = "Data Scientist"
@@ -20,13 +18,9 @@ SEARCH_QUERY = "Data Scientist"
 def collect_data(collectors_config) -> List[Dict[str, Any]]:
     final_parsed_result = []
     for CollectorClass, extra_kwargs in collectors_config:
-        collector_data_dir = PARSED_DATA_DIR / CollectorClass.source_name
-        os.makedirs(collector_data_dir, exist_ok=True)
-
         try:
             collector = CollectorClass(
-                key_words=SEARCH_QUERY,
-                data_dir=collector_data_dir,
+                keywords=SEARCH_QUERY,
                 **extra_kwargs
             )
 
@@ -67,7 +61,6 @@ def extract_features(cleaned_data: List[Dict[str, Any]]) -> List[Dict[str, Any]]
 
 
 def main():
-    PARSED_DATA_DIR.mkdir(exist_ok=True)
     collectors_config = [
         (DjinniCollector, {'use_cache':True}),
         (RemoteokCollector,{'use_cache':True}),
@@ -85,7 +78,7 @@ def main():
 
     # saving extracted features
     RESULTS_DIR.mkdir(exist_ok=True)
-    filename = SEARCH_QUERY.replace(" ", "_") + ".json"
+    filename = safe_filename(SEARCH_QUERY) + ".json"
 
     try:
         save_json(data_with_extracted_features, RESULTS_DIR / filename)
