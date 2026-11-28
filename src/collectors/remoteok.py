@@ -2,7 +2,7 @@
 from src.collectors.base import BaseCollector
 from typing import Optional
 from pathlib import Path
-from typing import List, Dict, Any
+from typing import List
 from bs4 import BeautifulSoup
 import json
 from src.models import JobItem
@@ -68,7 +68,7 @@ class RemoteokCollector(BaseCollector):
 
 
 
-    def _parse_job(self, job_block) -> Dict[str, Any]:
+    def _parse_job(self, job_block) -> JobItem:
         """Extracts job details from HTML, prioritizing structured JSON-LD data."""
 
         # title
@@ -102,11 +102,11 @@ class RemoteokCollector(BaseCollector):
             source=self.source_name,
         )
 
-        return job_item.to_dict()
+        return job_item
 
 
 
-    def _collect_internal(self) -> List[Dict[str, Any]]:
+    def _collect_internal(self) -> List[JobItem]:
         """Handles browser lifecycle and scrapes job listings from the search page."""
 
         results = []

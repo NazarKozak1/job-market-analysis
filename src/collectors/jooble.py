@@ -54,8 +54,8 @@ class JoobleCollector(BaseCollector):
             self._page = ChromiumPage()
         return self._page
 
-    def _prepare_job_dict(self, job_raw: Dict[str, Any]) -> Dict[str, Any]:
-        """Navigates to the job link to extract the full description text."""
+    def _prepare_job_item(self, job_raw: Dict[str, Any]) -> JobItem:
+        """Navigates to the job link to extract the full description text and builds a JobItem."""
         job_title = job_raw.get("title")
         job_link = job_raw.get("link")
         company_name = job_raw.get("company")
@@ -97,10 +97,10 @@ class JoobleCollector(BaseCollector):
             source=source,
         )
 
-        return job_item.to_dict()
+        return job_item
 
 
-    def _collect_internal(self) -> List[Dict[str, Any]]:
+    def _collect_internal(self) -> List[JobItem]:
         """Orchestrates API requests and iterates through paginated job results."""
         try:
             load_dotenv()
@@ -141,7 +141,7 @@ class JoobleCollector(BaseCollector):
                     break
                 else:
                     for job in jobs_on_page:
-                        final_result.append(self._prepare_job_dict(job))
+                        final_result.append(self._prepare_job_item(job))
                         #self.logger.debug(f"Parsing complete, job")
                     self.logger.debug(f"Page {page} loaded. (+{len(jobs_on_page)} jobs). Total: {len(final_result)}")
 

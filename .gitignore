@@ -27,5 +27,7 @@ data/parsed_data/
 notebooks/EDA_data_science/assets/*.png
 !notebooks/EDA_data_science/assets/example_for_readme.png
 notebooks/EDA_data_science/linkedin_photos/
+playground.ipynb
 
 CLAUDE.md
+

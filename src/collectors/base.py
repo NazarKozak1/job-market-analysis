@@ -5,6 +5,7 @@ from pathlib import Path
 from abc import ABC, abstractmethod
 from typing import List, Dict, Any, Optional
 from src.config import PARSED_DATA_DIR
+from src.models import JobItem
 from src.utils.io import load_json, save_json
 from src.utils.safe_file_naming import safe_filename
 
@@ -73,7 +74,8 @@ class BaseCollector(ABC):
                 self.logger.warning(f"No cache file was found for '{self.keywords}', scraping instead")
 
         self.cache_file = self._new_cache_path()
-        data = self._collect_internal()
+        job_items = self._collect_internal()
+        data = [job.to_dict() for job in job_items]
 
         if data:
             save_json(data, self.cache_file)
@@ -81,6 +83,9 @@ class BaseCollector(ABC):
         return data
 
     @abstractmethod
-    def _collect_internal(self) -> List[Dict[str, Any]]:
-        """Specific scraping logic to be implemented by child classes."""
+    def _collect_internal(self) -> List[JobItem]:
+        """Specific scraping logic to be implemented by child classes.
+
+        Must return JobItem objects; collect() converts them to dicts.
+        """
         pass

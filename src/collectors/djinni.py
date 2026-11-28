@@ -3,7 +3,7 @@ from typing import Optional
 import requests
 from pathlib import Path
 from bs4 import BeautifulSoup
-from typing import List, Dict, Any
+from typing import List, Dict
 from src.collectors.base import BaseCollector
 import time
 from src.models import JobItem
@@ -60,8 +60,8 @@ class DjinniCollector(BaseCollector):
 
 
 
-    def _parse_job(self, job_block) -> Dict[str, Any]:
-        """Extracts individual job details from an HTML block and returns a dictionary."""
+    def _parse_job(self, job_block) -> JobItem:
+        """Extracts individual job details from an HTML block and returns a JobItem."""
 
         # company name
         company_block = job_block.select_one(
@@ -90,10 +90,10 @@ class DjinniCollector(BaseCollector):
             source=self.source_name,
         )
 
-        return job_item.to_dict()
+        return job_item
 
 
-    def _collect_internal(self, max_pages: Optional[int] = None) -> List[Dict[str, Any]]:
+    def _collect_internal(self, max_pages: Optional[int] = None) -> List[JobItem]:
         """Iterates through paginated job search results and collects job data."""
         results = []
         page = 1
@@ -109,8 +109,7 @@ class DjinniCollector(BaseCollector):
             job_blocks = soup.select("ul.list-unstyled.list-jobs.mb-4 > li.mb-4")
 
             for job_block in job_blocks:
-                job_data = self._parse_job(job_block)
-                results.append(job_data)
+                results.append(self._parse_job(job_block))
 
             # find new page
             next_page_tag = soup.select_one(
