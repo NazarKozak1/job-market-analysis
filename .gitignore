@@ -1,6 +1,7 @@
 # secrets
 .env
 !.env.example
+**/.dlt/secrets.toml
 
 # python
 __pycache__/
@@ -32,3 +33,4 @@ playground.ipynb
 CLAUDE.md
 TODO.md
 
+data/

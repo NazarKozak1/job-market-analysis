@@ -160,7 +160,7 @@ class SkillNormalizer:
 if __name__ == "__main__":
     try:
         data = load_json(
-            Path(r"C:\Users\nazar\Desktop\pet projects\job-market-analysis\data\results\Data_Scientist.json"))
+            Path(r"/data/results/Data_Scientist.json"))
         df = pd.DataFrame(data)
 
         if "skills" in df.columns:

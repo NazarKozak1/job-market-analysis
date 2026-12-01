@@ -3,7 +3,7 @@ import logging
 from src.config import ROOT_DIR
 from src.utils.logger import setup_logging
 from collectors import DjinniCollector, RemoteokCollector, JoobleCollector
-from  data_transformers import JobPreprocessor, JobFeatureExtractor
+from src.transformation.data_transformers import JobPreprocessor, JobFeatureExtractor
 from copy import deepcopy
 from src.utils.io import save_json
 from src.utils.safe_file_naming import safe_filename

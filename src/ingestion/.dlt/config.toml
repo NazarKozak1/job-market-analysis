@@ -1,0 +1,15 @@
+[sources.ba]
+# Bundesagentur fuer Arbeit
+base_url = "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v6"
+details_url = "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/{}"
+location = "Bayern"
+search_radius = 0
+job_field = "Informatik" # todo add another search fields
+page_size = 50
+max_page = 1000
+
+[runtime]
+log_level = "INFO"
+request_max_attempts = 5
+request_backoff_factor = 1
+request_timeout = 60
