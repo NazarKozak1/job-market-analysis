@@ -34,3 +34,7 @@ CLAUDE.md
 TODO.md
 
 data/
+
+src/transformation/dbt/target/
+src/transformation/dbt/logs/
+src/transformation/dbt/.user.yml
