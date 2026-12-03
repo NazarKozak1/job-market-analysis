@@ -7,3 +7,4 @@ sources:
       - name: jobs
       - name: jobs_details_extended
       - name: jobs_details_extended__stellenlokationen
+      - name: _dlt_loads

@@ -1,3 +1,9 @@
+with last_load as (
+    select max(inserted_at) as loaded_at
+    from {{ source('raw', '_dlt_loads') }}
+    where status = 0
+)
+
 select
     d.job_id,
     d.employer_id,
@@ -42,7 +48,7 @@ from {{ ref('stg_jobs_details') }} d join lateral(
             and (
                 temp.valid_to is NULL
                     or
-                abs(temp.valid_to :: date - current_date) between 0 and 30
+                temp.valid_to >= (select loaded_at from last_load) - interval 30 day
                 )
         order by temp.valid_from desc
         limit 1
