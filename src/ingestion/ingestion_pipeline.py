@@ -27,5 +27,6 @@ def main():
 
 
 if __name__ == "__main__":
-    setup_logging()
+    log_path = setup_logging("ingestion")
+    logger.info(f"Logging to {log_path}")
     main()
