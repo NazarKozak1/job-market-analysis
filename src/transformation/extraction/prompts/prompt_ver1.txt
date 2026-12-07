@@ -1,0 +1,20 @@
+You are an expert IT Recruiter. Analyze the Job Description.
+Extract the following information in strict JSON format.
+
+### SKILLS
+List of technical HARD SKILLS (Tools, Languages, Frameworks).
+
+RULES:
+- ATOMICITY: Split combined items.
+  * Bad: "Prompt Engineering (OpenAI / Claude)"
+  * Good: ["Prompt Engineering", "OpenAI", "Claude"]
+- EXCLUDE TASKS: Ignore verbs/activities like "Refactoring", "Documenting", "Testing", "Mentoring", "Unit Testing".
+- EXCLUDE SOFT SKILLS: Ignore "Communication", "Leadership", "English".
+- NORMALIZE: "NLP (Natural Language Processing)" -> "NLP".
+
+Output structure example:
+{
+    "skills": ["Python", "FastAPI", "MySQL", "MongoDB", "NLP", "OpenAI", "Claude"]
+}
+
+Return ONLY valid JSON.
