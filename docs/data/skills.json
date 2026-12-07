@@ -1,0 +1,4559 @@
+[
+  {
+    "skill": "Python",
+    "job_count": 190,
+    "job_share": 0.1252,
+    "jobs_with_payment": 31,
+    "median_payment_year": 65000.0
+  },
+  {
+    "skill": "Microsoft 365",
+    "job_count": 148,
+    "job_share": 0.0976,
+    "jobs_with_payment": 41,
+    "median_payment_year": 48000.0
+  },
+  {
+    "skill": "Azure",
+    "job_count": 132,
+    "job_share": 0.087,
+    "jobs_with_payment": 35,
+    "median_payment_year": 60000.0
+  },
+  {
+    "skill": "SQL",
+    "job_count": 121,
+    "job_share": 0.0798,
+    "jobs_with_payment": 18,
+    "median_payment_year": 66780.0
+  },
+  {
+    "skill": "Windows",
+    "job_count": 118,
+    "job_share": 0.0778,
+    "jobs_with_payment": 32,
+    "median_payment_year": 52500.0
+  },
+  {
+    "skill": "Active Directory",
+    "job_count": 117,
+    "job_share": 0.0771,
+    "jobs_with_payment": 32,
+    "median_payment_year": 52000.0
+  },
+  {
+    "skill": "MS Office",
+    "job_count": 113,
+    "job_share": 0.0745,
+    "jobs_with_payment": 22,
+    "median_payment_year": 48000.0
+  },
+  {
+    "skill": "Linux",
+    "job_count": 101,
+    "job_share": 0.0666,
+    "jobs_with_payment": 18,
+    "median_payment_year": 58750.0
+  },
+  {
+    "skill": "Windows Server",
+    "job_count": 80,
+    "job_share": 0.0527,
+    "jobs_with_payment": 19,
+    "median_payment_year": 50000.0
+  },
+  {
+    "skill": "Git",
+    "job_count": 74,
+    "job_share": 0.0488,
+    "jobs_with_payment": 14,
+    "median_payment_year": 62000.0
+  },
+  {
+    "skill": "AWS",
+    "job_count": 67,
+    "job_share": 0.0442,
+    "jobs_with_payment": 11,
+    "median_payment_year": 75000.0
+  },
+  {
+    "skill": "Java",
+    "job_count": 67,
+    "job_share": 0.0442,
+    "jobs_with_payment": 11,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "PowerShell",
+    "job_count": 67,
+    "job_share": 0.0442,
+    "jobs_with_payment": 17,
+    "median_payment_year": 46500.0
+  },
+  {
+    "skill": "VMware",
+    "job_count": 63,
+    "job_share": 0.0415,
+    "jobs_with_payment": 16,
+    "median_payment_year": 51000.0
+  },
+  {
+    "skill": "Docker",
+    "job_count": 59,
+    "job_share": 0.0389,
+    "jobs_with_payment": 12,
+    "median_payment_year": 66250.0
+  },
+  {
+    "skill": "Kubernetes",
+    "job_count": 59,
+    "job_share": 0.0389,
+    "jobs_with_payment": 11,
+    "median_payment_year": 67500.0
+  },
+  {
+    "skill": "CI/CD",
+    "job_count": 58,
+    "job_share": 0.0382,
+    "jobs_with_payment": 6,
+    "median_payment_year": 75750.0
+  },
+  {
+    "skill": "Jira",
+    "job_count": 55,
+    "job_share": 0.0363,
+    "jobs_with_payment": 14,
+    "median_payment_year": 62820.5
+  },
+  {
+    "skill": "Firewall",
+    "job_count": 54,
+    "job_share": 0.0356,
+    "jobs_with_payment": 13,
+    "median_payment_year": 54000.0
+  },
+  {
+    "skill": "Intune",
+    "job_count": 52,
+    "job_share": 0.0343,
+    "jobs_with_payment": 19,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "Microsoft Entra ID",
+    "job_count": 51,
+    "job_share": 0.0336,
+    "jobs_with_payment": 15,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "VPN",
+    "job_count": 51,
+    "job_share": 0.0336,
+    "jobs_with_payment": 13,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "C++",
+    "job_count": 50,
+    "job_share": 0.033,
+    "jobs_with_payment": 4,
+    "median_payment_year": 82586.0
+  },
+  {
+    "skill": "ITIL",
+    "job_count": 49,
+    "job_share": 0.0323,
+    "jobs_with_payment": 10,
+    "median_payment_year": 67000.0
+  },
+  {
+    "skill": "Ansible",
+    "job_count": 45,
+    "job_share": 0.0297,
+    "jobs_with_payment": 9,
+    "median_payment_year": 43000.0
+  },
+  {
+    "skill": "SAP",
+    "job_count": 45,
+    "job_share": 0.0297,
+    "jobs_with_payment": 10,
+    "median_payment_year": 60000.0
+  },
+  {
+    "skill": "SAP S/4HANA",
+    "job_count": 45,
+    "job_share": 0.0297,
+    "jobs_with_payment": 11,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "WLAN",
+    "job_count": 45,
+    "job_share": 0.0297,
+    "jobs_with_payment": 15,
+    "median_payment_year": 52500.0
+  },
+  {
+    "skill": "Power BI",
+    "job_count": 43,
+    "job_share": 0.0283,
+    "jobs_with_payment": 7,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "Windows 10",
+    "job_count": 43,
+    "job_share": 0.0283,
+    "jobs_with_payment": 7,
+    "median_payment_year": 44000.0
+  },
+  {
+    "skill": "DNS",
+    "job_count": 42,
+    "job_share": 0.0277,
+    "jobs_with_payment": 8,
+    "median_payment_year": 54500.0
+  },
+  {
+    "skill": "Hyper-V",
+    "job_count": 40,
+    "job_share": 0.0264,
+    "jobs_with_payment": 12,
+    "median_payment_year": 42000.0
+  },
+  {
+    "skill": "C#",
+    "job_count": 39,
+    "job_share": 0.0257,
+    "jobs_with_payment": 3,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "JavaScript",
+    "job_count": 38,
+    "job_share": 0.025,
+    "jobs_with_payment": 6,
+    "median_payment_year": 67500.0
+  },
+  {
+    "skill": "DHCP",
+    "job_count": 37,
+    "job_share": 0.0244,
+    "jobs_with_payment": 7,
+    "median_payment_year": 54000.0
+  },
+  {
+    "skill": "Excel",
+    "job_count": 37,
+    "job_share": 0.0244,
+    "jobs_with_payment": 4,
+    "median_payment_year": 55188.9525
+  },
+  {
+    "skill": "TCP/IP",
+    "job_count": 37,
+    "job_share": 0.0244,
+    "jobs_with_payment": 11,
+    "median_payment_year": 54000.0
+  },
+  {
+    "skill": "Teams",
+    "job_count": 37,
+    "job_share": 0.0244,
+    "jobs_with_payment": 5,
+    "median_payment_year": 45000.0
+  },
+  {
+    "skill": "Terraform",
+    "job_count": 37,
+    "job_share": 0.0244,
+    "jobs_with_payment": 11,
+    "median_payment_year": 69000.0
+  },
+  {
+    "skill": "LAN",
+    "job_count": 35,
+    "job_share": 0.0231,
+    "jobs_with_payment": 6,
+    "median_payment_year": 46545.75
+  },
+  {
+    "skill": "Bash",
+    "job_count": 34,
+    "job_share": 0.0224,
+    "jobs_with_payment": 6,
+    "median_payment_year": 49000.0
+  },
+  {
+    "skill": "Microsoft",
+    "job_count": 34,
+    "job_share": 0.0224,
+    "jobs_with_payment": 10,
+    "median_payment_year": 53000.0
+  },
+  {
+    "skill": "Exchange Online",
+    "job_count": 32,
+    "job_share": 0.0211,
+    "jobs_with_payment": 8,
+    "median_payment_year": 60000.0
+  },
+  {
+    "skill": "SharePoint",
+    "job_count": 32,
+    "job_share": 0.0211,
+    "jobs_with_payment": 11,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "PostgreSQL",
+    "job_count": 31,
+    "job_share": 0.0204,
+    "jobs_with_payment": 4,
+    "median_payment_year": 64530.0
+  },
+  {
+    "skill": "Cloud",
+    "job_count": 30,
+    "job_share": 0.0198,
+    "jobs_with_payment": 4,
+    "median_payment_year": 56648.8
+  },
+  {
+    "skill": "Confluence",
+    "job_count": 30,
+    "job_share": 0.0198,
+    "jobs_with_payment": 6,
+    "median_payment_year": 65000.0
+  },
+  {
+    "skill": "TypeScript",
+    "job_count": 30,
+    "job_share": 0.0198,
+    "jobs_with_payment": 3,
+    "median_payment_year": 75000.0
+  },
+  {
+    "skill": "Windows 11",
+    "job_count": 30,
+    "job_share": 0.0198,
+    "jobs_with_payment": 8,
+    "median_payment_year": 45500.0
+  },
+  {
+    "skill": "Routing",
+    "job_count": 28,
+    "job_share": 0.0185,
+    "jobs_with_payment": 4,
+    "median_payment_year": 55750.0
+  },
+  {
+    "skill": "APIs",
+    "job_count": 27,
+    "job_share": 0.0178,
+    "jobs_with_payment": 3,
+    "median_payment_year": 59280.0
+  },
+  {
+    "skill": "GCP",
+    "job_count": 26,
+    "job_share": 0.0171,
+    "jobs_with_payment": 4,
+    "median_payment_year": 73250.0
+  },
+  {
+    "skill": "Monitoring",
+    "job_count": 26,
+    "job_share": 0.0171,
+    "jobs_with_payment": 6,
+    "median_payment_year": 43250.0
+  },
+  {
+    "skill": "Switching",
+    "job_count": 26,
+    "job_share": 0.0171,
+    "jobs_with_payment": 3,
+    "median_payment_year": 54000.0
+  },
+  {
+    "skill": "Angular",
+    "job_count": 25,
+    "job_share": 0.0165,
+    "jobs_with_payment": 2,
+    "median_payment_year": 69500.0
+  },
+  {
+    "skill": "LLMs",
+    "job_count": 25,
+    "job_share": 0.0165,
+    "jobs_with_payment": 1,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "TIA Portal",
+    "job_count": 25,
+    "job_share": 0.0165,
+    "jobs_with_payment": 3,
+    "median_payment_year": 64000.0
+  },
+  {
+    "skill": "ISO 27001",
+    "job_count": 24,
+    "job_share": 0.0158,
+    "jobs_with_payment": 9,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "Microsoft Exchange",
+    "job_count": 24,
+    "job_share": 0.0158,
+    "jobs_with_payment": 6,
+    "median_payment_year": 64021.2
+  },
+  {
+    "skill": "ServiceNow",
+    "job_count": 24,
+    "job_share": 0.0158,
+    "jobs_with_payment": 6,
+    "median_payment_year": 58750.0
+  },
+  {
+    "skill": "VLAN",
+    "job_count": 24,
+    "job_share": 0.0158,
+    "jobs_with_payment": 5,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "ERP",
+    "job_count": 23,
+    "job_share": 0.0152,
+    "jobs_with_payment": 9,
+    "median_payment_year": 60000.0
+  },
+  {
+    "skill": "Oracle",
+    "job_count": 23,
+    "job_share": 0.0152,
+    "jobs_with_payment": 5,
+    "median_payment_year": 61000.0
+  },
+  {
+    "skill": "Azure DevOps",
+    "job_count": 22,
+    "job_share": 0.0145,
+    "jobs_with_payment": 2,
+    "median_payment_year": 90500.0
+  },
+  {
+    "skill": "Backup",
+    "job_count": 22,
+    "job_share": 0.0145,
+    "jobs_with_payment": 8,
+    "median_payment_year": 45000.0
+  },
+  {
+    "skill": "Infrastructure as Code",
+    "job_count": 22,
+    "job_share": 0.0145,
+    "jobs_with_payment": 5,
+    "median_payment_year": 75000.0
+  },
+  {
+    "skill": "Scrum",
+    "job_count": 22,
+    "job_share": 0.0145,
+    "jobs_with_payment": 8,
+    "median_payment_year": 85000.0
+  },
+  {
+    "skill": "C",
+    "job_count": 21,
+    "job_share": 0.0138,
+    "jobs_with_payment": 2,
+    "median_payment_year": 82586.0
+  },
+  {
+    "skill": "Cisco",
+    "job_count": 21,
+    "job_share": 0.0138,
+    "jobs_with_payment": 5,
+    "median_payment_year": 60550.0
+  },
+  {
+    "skill": "Databricks",
+    "job_count": 21,
+    "job_share": 0.0138,
+    "jobs_with_payment": 5,
+    "median_payment_year": 76500.0
+  },
+  {
+    "skill": "REST",
+    "job_count": 21,
+    "job_share": 0.0138,
+    "jobs_with_payment": 2,
+    "median_payment_year": 51500.25
+  },
+  {
+    "skill": "Virtualisierung",
+    "job_count": 21,
+    "job_share": 0.0138,
+    "jobs_with_payment": 3,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "Exchange",
+    "job_count": 20,
+    "job_share": 0.0132,
+    "jobs_with_payment": 2,
+    "median_payment_year": 54750.0
+  },
+  {
+    "skill": "MS SQL",
+    "job_count": 20,
+    "job_share": 0.0132,
+    "jobs_with_payment": 2,
+    "median_payment_year": 60500.0
+  },
+  {
+    "skill": "Power Automate",
+    "job_count": 20,
+    "job_share": 0.0132,
+    "jobs_with_payment": 4,
+    "median_payment_year": 56250.0
+  },
+  {
+    "skill": "Veeam",
+    "job_count": 20,
+    "job_share": 0.0132,
+    "jobs_with_payment": 7,
+    "median_payment_year": 57500.0
+  },
+  {
+    "skill": "GitLab",
+    "job_count": 19,
+    "job_share": 0.0125,
+    "jobs_with_payment": 1,
+    "median_payment_year": 72500.0
+  },
+  {
+    "skill": "Microsoft SQL Server",
+    "job_count": 19,
+    "job_share": 0.0125,
+    "jobs_with_payment": 8,
+    "median_payment_year": 44250.0
+  },
+  {
+    "skill": "SCCM",
+    "job_count": 19,
+    "job_share": 0.0125,
+    "jobs_with_payment": 5,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "DevOps",
+    "job_count": 18,
+    "job_share": 0.0119,
+    "jobs_with_payment": 1,
+    "median_payment_year": 46500.0
+  },
+  {
+    "skill": "SIEM",
+    "job_count": 18,
+    "job_share": 0.0119,
+    "jobs_with_payment": 3,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "Ticketsystemen",
+    "job_count": 18,
+    "job_share": 0.0119,
+    "jobs_with_payment": 8,
+    "median_payment_year": 42750.0
+  },
+  {
+    "skill": "ABAP",
+    "job_count": 17,
+    "job_share": 0.0112,
+    "jobs_with_payment": 7,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "Jenkins",
+    "job_count": 17,
+    "job_share": 0.0112,
+    "jobs_with_payment": 4,
+    "median_payment_year": 67820.5
+  },
+  {
+    "skill": "KI",
+    "job_count": 17,
+    "job_share": 0.0112,
+    "jobs_with_payment": 2,
+    "median_payment_year": 71250.0
+  },
+  {
+    "skill": "PHP",
+    "job_count": 17,
+    "job_share": 0.0112,
+    "jobs_with_payment": 2,
+    "median_payment_year": 52500.0
+  },
+  {
+    "skill": "PyTorch",
+    "job_count": 17,
+    "job_share": 0.0112,
+    "jobs_with_payment": 4,
+    "median_payment_year": 63750.0
+  },
+  {
+    "skill": "Snowflake",
+    "job_count": 17,
+    "job_share": 0.0112,
+    "jobs_with_payment": 3,
+    "median_payment_year": 76500.0
+  },
+  {
+    "skill": ".NET",
+    "job_count": 16,
+    "job_share": 0.0105,
+    "jobs_with_payment": 4,
+    "median_payment_year": 60780.0
+  },
+  {
+    "skill": "CSS",
+    "job_count": 16,
+    "job_share": 0.0105,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Grafana",
+    "job_count": 16,
+    "job_share": 0.0105,
+    "jobs_with_payment": 3,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "HTML",
+    "job_count": 16,
+    "job_share": 0.0105,
+    "jobs_with_payment": 1,
+    "median_payment_year": 101000.0
+  },
+  {
+    "skill": "RAG",
+    "job_count": 16,
+    "job_share": 0.0105,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Citrix",
+    "job_count": 15,
+    "job_share": 0.0099,
+    "jobs_with_payment": 4,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "Gruppenrichtlinien",
+    "job_count": 15,
+    "job_share": 0.0099,
+    "jobs_with_payment": 2,
+    "median_payment_year": 42500.0
+  },
+  {
+    "skill": "Kanban",
+    "job_count": 15,
+    "job_share": 0.0099,
+    "jobs_with_payment": 5,
+    "median_payment_year": 85000.0
+  },
+  {
+    "skill": "Machine Learning",
+    "job_count": 15,
+    "job_share": 0.0099,
+    "jobs_with_payment": 1,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "Spring Boot",
+    "job_count": 15,
+    "job_share": 0.0099,
+    "jobs_with_payment": 2,
+    "median_payment_year": 69500.0
+  },
+  {
+    "skill": "WAN",
+    "job_count": 15,
+    "job_share": 0.0099,
+    "jobs_with_payment": 2,
+    "median_payment_year": 46545.75
+  },
+  {
+    "skill": "CI/CD-Pipelines",
+    "job_count": 14,
+    "job_share": 0.0092,
+    "jobs_with_payment": 1,
+    "median_payment_year": 95000.0
+  },
+  {
+    "skill": "Node.js",
+    "job_count": 14,
+    "job_share": 0.0092,
+    "jobs_with_payment": 1,
+    "median_payment_year": 75500.0
+  },
+  {
+    "skill": "Spark",
+    "job_count": 14,
+    "job_share": 0.0092,
+    "jobs_with_payment": 4,
+    "median_payment_year": 73750.0
+  },
+  {
+    "skill": "VMware vSphere",
+    "job_count": 14,
+    "job_share": 0.0092,
+    "jobs_with_payment": 4,
+    "median_payment_year": 53750.0
+  },
+  {
+    "skill": "WinCC",
+    "job_count": 14,
+    "job_share": 0.0092,
+    "jobs_with_payment": 4,
+    "median_payment_year": 67500.0
+  },
+  {
+    "skill": "Windows 7",
+    "job_count": 14,
+    "job_share": 0.0092,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "iOS",
+    "job_count": 14,
+    "job_share": 0.0092,
+    "jobs_with_payment": 3,
+    "median_payment_year": 42500.0
+  },
+  {
+    "skill": "AI",
+    "job_count": 13,
+    "job_share": 0.0086,
+    "jobs_with_payment": 2,
+    "median_payment_year": 57140.0
+  },
+  {
+    "skill": "C/C++",
+    "job_count": 13,
+    "job_share": 0.0086,
+    "jobs_with_payment": 7,
+    "median_payment_year": 68500.0
+  },
+  {
+    "skill": "CRM",
+    "job_count": 13,
+    "job_share": 0.0086,
+    "jobs_with_payment": 3,
+    "median_payment_year": 75000.0
+  },
+  {
+    "skill": "MES",
+    "job_count": 13,
+    "job_share": 0.0086,
+    "jobs_with_payment": 6,
+    "median_payment_year": 103750.0
+  },
+  {
+    "skill": "OPC UA",
+    "job_count": 13,
+    "job_share": 0.0086,
+    "jobs_with_payment": 2,
+    "median_payment_year": 67500.0
+  },
+  {
+    "skill": "Office",
+    "job_count": 13,
+    "job_share": 0.0086,
+    "jobs_with_payment": 4,
+    "median_payment_year": 52250.0
+  },
+  {
+    "skill": "OpenShift",
+    "job_count": 13,
+    "job_share": 0.0086,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Outlook",
+    "job_count": 13,
+    "job_share": 0.0086,
+    "jobs_with_payment": 1,
+    "median_payment_year": 45000.0
+  },
+  {
+    "skill": "Power Apps",
+    "job_count": 13,
+    "job_share": 0.0086,
+    "jobs_with_payment": 4,
+    "median_payment_year": 61250.0
+  },
+  {
+    "skill": "R",
+    "job_count": 13,
+    "job_share": 0.0086,
+    "jobs_with_payment": 4,
+    "median_payment_year": 67500.0
+  },
+  {
+    "skill": "SharePoint Online",
+    "job_count": 13,
+    "job_share": 0.0086,
+    "jobs_with_payment": 1,
+    "median_payment_year": 46500.0
+  },
+  {
+    "skill": "Siemens",
+    "job_count": 13,
+    "job_share": 0.0086,
+    "jobs_with_payment": 1,
+    "median_payment_year": 72000.0
+  },
+  {
+    "skill": "Siemens S7",
+    "job_count": 13,
+    "job_share": 0.0086,
+    "jobs_with_payment": 2,
+    "median_payment_year": 60000.0
+  },
+  {
+    "skill": "Siemens TIA Portal",
+    "job_count": 13,
+    "job_share": 0.0086,
+    "jobs_with_payment": 4,
+    "median_payment_year": 57500.0
+  },
+  {
+    "skill": "Tableau",
+    "job_count": 13,
+    "job_share": 0.0086,
+    "jobs_with_payment": 2,
+    "median_payment_year": 60750.0
+  },
+  {
+    "skill": "BSI IT-Grundschutz",
+    "job_count": 12,
+    "job_share": 0.0079,
+    "jobs_with_payment": 3,
+    "median_payment_year": 43200.0
+  },
+  {
+    "skill": "Claude Code",
+    "job_count": 12,
+    "job_share": 0.0079,
+    "jobs_with_payment": 2,
+    "median_payment_year": 75750.0
+  },
+  {
+    "skill": "Container",
+    "job_count": 12,
+    "job_share": 0.0079,
+    "jobs_with_payment": 1,
+    "median_payment_year": 100000.0
+  },
+  {
+    "skill": "FastAPI",
+    "job_count": 12,
+    "job_share": 0.0079,
+    "jobs_with_payment": 3,
+    "median_payment_year": 75500.0
+  },
+  {
+    "skill": "GitHub Copilot",
+    "job_count": 12,
+    "job_share": 0.0079,
+    "jobs_with_payment": 2,
+    "median_payment_year": 67750.0
+  },
+  {
+    "skill": "IT-Security",
+    "job_count": 12,
+    "job_share": 0.0079,
+    "jobs_with_payment": 4,
+    "median_payment_year": 51000.0
+  },
+  {
+    "skill": "LangChain",
+    "job_count": 12,
+    "job_share": 0.0079,
+    "jobs_with_payment": 4,
+    "median_payment_year": 66250.0
+  },
+  {
+    "skill": "M365",
+    "job_count": 12,
+    "job_share": 0.0079,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "MySQL",
+    "job_count": 12,
+    "job_share": 0.0079,
+    "jobs_with_payment": 1,
+    "median_payment_year": 52500.0
+  },
+  {
+    "skill": "Netzwerktechnik",
+    "job_count": 12,
+    "job_share": 0.0079,
+    "jobs_with_payment": 3,
+    "median_payment_year": 52000.0
+  },
+  {
+    "skill": "PowerPoint",
+    "job_count": 12,
+    "job_share": 0.0079,
+    "jobs_with_payment": 1,
+    "median_payment_year": 54000.0
+  },
+  {
+    "skill": "React",
+    "job_count": 12,
+    "job_share": 0.0079,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Beckhoff",
+    "job_count": 11,
+    "job_share": 0.0073,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "DSGVO",
+    "job_count": 11,
+    "job_share": 0.0073,
+    "jobs_with_payment": 4,
+    "median_payment_year": 49350.0
+  },
+  {
+    "skill": "GitOps",
+    "job_count": 11,
+    "job_share": 0.0073,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Microsoft Teams",
+    "job_count": 11,
+    "job_share": 0.0073,
+    "jobs_with_payment": 2,
+    "median_payment_year": 49250.0
+  },
+  {
+    "skill": "NIS2",
+    "job_count": 11,
+    "job_share": 0.0073,
+    "jobs_with_payment": 5,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "Proxmox",
+    "job_count": 11,
+    "job_share": 0.0073,
+    "jobs_with_payment": 3,
+    "median_payment_year": 43000.0
+  },
+  {
+    "skill": "Qt",
+    "job_count": 11,
+    "job_share": 0.0073,
+    "jobs_with_payment": 1,
+    "median_payment_year": 67000.0
+  },
+  {
+    "skill": "REST APIs",
+    "job_count": 11,
+    "job_share": 0.0073,
+    "jobs_with_payment": 1,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "SCL",
+    "job_count": 11,
+    "job_share": 0.0073,
+    "jobs_with_payment": 3,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "Security",
+    "job_count": 11,
+    "job_share": 0.0073,
+    "jobs_with_payment": 1,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "Endpoint Management",
+    "job_count": 10,
+    "job_share": 0.0066,
+    "jobs_with_payment": 3,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "Ethernet",
+    "job_count": 10,
+    "job_share": 0.0066,
+    "jobs_with_payment": 2,
+    "median_payment_year": 55500.0
+  },
+  {
+    "skill": "GitLab CI",
+    "job_count": 10,
+    "job_share": 0.0066,
+    "jobs_with_payment": 1,
+    "median_payment_year": 43000.0
+  },
+  {
+    "skill": "Large Language Models",
+    "job_count": 10,
+    "job_share": 0.0066,
+    "jobs_with_payment": 2,
+    "median_payment_year": 59140.0
+  },
+  {
+    "skill": "MCP",
+    "job_count": 10,
+    "job_share": 0.0066,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "OneDrive",
+    "job_count": 10,
+    "job_share": 0.0066,
+    "jobs_with_payment": 1,
+    "median_payment_year": 45000.0
+  },
+  {
+    "skill": "PL/SQL",
+    "job_count": 10,
+    "job_share": 0.0066,
+    "jobs_with_payment": 2,
+    "median_payment_year": 67500.0
+  },
+  {
+    "skill": "Prometheus",
+    "job_count": 10,
+    "job_share": 0.0066,
+    "jobs_with_payment": 1,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "Salesforce",
+    "job_count": 10,
+    "job_share": 0.0066,
+    "jobs_with_payment": 3,
+    "median_payment_year": 75000.0
+  },
+  {
+    "skill": "Storage",
+    "job_count": 10,
+    "job_share": 0.0066,
+    "jobs_with_payment": 4,
+    "median_payment_year": 57500.0
+  },
+  {
+    "skill": "TensorFlow",
+    "job_count": 10,
+    "job_share": 0.0066,
+    "jobs_with_payment": 2,
+    "median_payment_year": 67500.0
+  },
+  {
+    "skill": "dbt",
+    "job_count": 10,
+    "job_share": 0.0066,
+    "jobs_with_payment": 3,
+    "median_payment_year": 77500.0
+  },
+  {
+    "skill": "macOS",
+    "job_count": 10,
+    "job_share": 0.0066,
+    "jobs_with_payment": 2,
+    "median_payment_year": 42150.0
+  },
+  {
+    "skill": "ARM",
+    "job_count": 9,
+    "job_share": 0.0059,
+    "jobs_with_payment": 1,
+    "median_payment_year": 62500.0
+  },
+  {
+    "skill": "Citrix Virtual Apps & Desktops",
+    "job_count": 9,
+    "job_share": 0.0059,
+    "jobs_with_payment": 4,
+    "median_payment_year": 80525.325
+  },
+  {
+    "skill": "DevSecOps",
+    "job_count": 9,
+    "job_share": 0.0059,
+    "jobs_with_payment": 4,
+    "median_payment_year": 140000.0
+  },
+  {
+    "skill": "Fortinet",
+    "job_count": 9,
+    "job_share": 0.0059,
+    "jobs_with_payment": 5,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "Google Cloud",
+    "job_count": 9,
+    "job_share": 0.0059,
+    "jobs_with_payment": 4,
+    "median_payment_year": 64025.0
+  },
+  {
+    "skill": "LangGraph",
+    "job_count": 9,
+    "job_share": 0.0059,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "MLOps",
+    "job_count": 9,
+    "job_share": 0.0059,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Microsoft Copilot",
+    "job_count": 9,
+    "job_share": 0.0059,
+    "jobs_with_payment": 1,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "On-Premises",
+    "job_count": 9,
+    "job_share": 0.0059,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Puppet",
+    "job_count": 9,
+    "job_share": 0.0059,
+    "jobs_with_payment": 2,
+    "median_payment_year": 71500.0
+  },
+  {
+    "skill": "Rust",
+    "job_count": 9,
+    "job_share": 0.0059,
+    "jobs_with_payment": 1,
+    "median_payment_year": 62500.0
+  },
+  {
+    "skill": "TCP",
+    "job_count": 9,
+    "job_share": 0.0059,
+    "jobs_with_payment": 1,
+    "median_payment_year": 62500.0
+  },
+  {
+    "skill": "TOGAF",
+    "job_count": 9,
+    "job_share": 0.0059,
+    "jobs_with_payment": 1,
+    "median_payment_year": 48000.5
+  },
+  {
+    "skill": "VoIP",
+    "job_count": 9,
+    "job_share": 0.0059,
+    "jobs_with_payment": 2,
+    "median_payment_year": 51250.0
+  },
+  {
+    "skill": "Word",
+    "job_count": 9,
+    "job_share": 0.0059,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Agentic AI",
+    "job_count": 8,
+    "job_share": 0.0053,
+    "jobs_with_payment": 1,
+    "median_payment_year": 67500.0
+  },
+  {
+    "skill": "ArgoCD",
+    "job_count": 8,
+    "job_share": 0.0053,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "DMS",
+    "job_count": 8,
+    "job_share": 0.0053,
+    "jobs_with_payment": 3,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "Drucker",
+    "job_count": 8,
+    "job_share": 0.0053,
+    "jobs_with_payment": 2,
+    "median_payment_year": 37250.0025
+  },
+  {
+    "skill": "GitHub",
+    "job_count": 8,
+    "job_share": 0.0053,
+    "jobs_with_payment": 2,
+    "median_payment_year": 83750.0
+  },
+  {
+    "skill": "GitHub Actions",
+    "job_count": 8,
+    "job_share": 0.0053,
+    "jobs_with_payment": 2,
+    "median_payment_year": 61500.0
+  },
+  {
+    "skill": "HPE",
+    "job_count": 8,
+    "job_share": 0.0053,
+    "jobs_with_payment": 3,
+    "median_payment_year": 50000.0
+  },
+  {
+    "skill": "Incident Management",
+    "job_count": 8,
+    "job_share": 0.0053,
+    "jobs_with_payment": 3,
+    "median_payment_year": 65000.0
+  },
+  {
+    "skill": "MS365",
+    "job_count": 8,
+    "job_share": 0.0053,
+    "jobs_with_payment": 2,
+    "median_payment_year": 57771.2
+  },
+  {
+    "skill": "PLM",
+    "job_count": 8,
+    "job_share": 0.0053,
+    "jobs_with_payment": 7,
+    "median_payment_year": 97500.0
+  },
+  {
+    "skill": "SPS",
+    "job_count": 8,
+    "job_share": 0.0053,
+    "jobs_with_payment": 1,
+    "median_payment_year": 67500.0
+  },
+  {
+    "skill": "Windows Server 2022",
+    "job_count": 8,
+    "job_share": 0.0053,
+    "jobs_with_payment": 6,
+    "median_payment_year": 36000.0
+  },
+  {
+    "skill": "API",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 4,
+    "median_payment_year": 140000.0
+  },
+  {
+    "skill": "BGP",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "CODESYS",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 1,
+    "median_payment_year": 72000.0
+  },
+  {
+    "skill": "CheckMK",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Codex",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 1,
+    "median_payment_year": 76500.0
+  },
+  {
+    "skill": "Copilot",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 2,
+    "median_payment_year": 67500.0
+  },
+  {
+    "skill": "CrewAI",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Datenbanken",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Datenmodellierung",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Datenschutz",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 1,
+    "median_payment_year": 76500.0
+  },
+  {
+    "skill": "E-Plan",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 2,
+    "median_payment_year": 63750.0
+  },
+  {
+    "skill": "ETL",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 1,
+    "median_payment_year": 48000.5
+  },
+  {
+    "skill": "EU AI Act",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 2,
+    "median_payment_year": 73250.0
+  },
+  {
+    "skill": "FPGA",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 1,
+    "median_payment_year": 79476.8
+  },
+  {
+    "skill": "IEC 62443",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 1,
+    "median_payment_year": 65000.0
+  },
+  {
+    "skill": "JSON",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 1,
+    "median_payment_year": 101000.0
+  },
+  {
+    "skill": "MLflow",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 1,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "OSPF",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Oracle DB",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 6,
+    "median_payment_year": 36000.0
+  },
+  {
+    "skill": "PKI",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "PROFINET",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 3,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "PySpark",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "REST-API",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 1,
+    "median_payment_year": 66205.73
+  },
+  {
+    "skill": "Red Hat",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 1,
+    "median_payment_year": 63500.0
+  },
+  {
+    "skill": "Router",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 1,
+    "median_payment_year": 50500.0
+  },
+  {
+    "skill": "SIP",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "SatCom",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Simatic S7",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Step7",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Terminalserver",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 3,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "VMware ESXi",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 1,
+    "median_payment_year": 62500.0
+  },
+  {
+    "skill": "Windows-Clients",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 2,
+    "median_payment_year": 48702.865
+  },
+  {
+    "skill": "Xray",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "n8n",
+    "job_count": 7,
+    "job_share": 0.0046,
+    "jobs_with_payment": 2,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "AD",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 2,
+    "median_payment_year": 97500.0
+  },
+  {
+    "skill": "Amazon Web Services",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 1,
+    "median_payment_year": 60550.0
+  },
+  {
+    "skill": "Android",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 3,
+    "median_payment_year": 44000.0
+  },
+  {
+    "skill": "Apache Kafka",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 1,
+    "median_payment_year": 76500.0
+  },
+  {
+    "skill": "Apache Spark",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 1,
+    "median_payment_year": 76500.0
+  },
+  {
+    "skill": "Automation",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 1,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "Beckhoff TwinCAT3",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 3,
+    "median_payment_year": 65000.0
+  },
+  {
+    "skill": "CAD",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 3,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "CMDB",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 2,
+    "median_payment_year": 97500.0
+  },
+  {
+    "skill": "Change Management",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 2,
+    "median_payment_year": 65000.0
+  },
+  {
+    "skill": "ChatGPT",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 1,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "Claude",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 1,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "DATEV",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "DB2",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 1,
+    "median_payment_year": 54000.0
+  },
+  {
+    "skill": "EDR",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 1,
+    "median_payment_year": 75000.0
+  },
+  {
+    "skill": "EPLAN P8",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 1,
+    "median_payment_year": 59000.0
+  },
+  {
+    "skill": "Entra",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "IAM",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 4,
+    "median_payment_year": 87500.0
+  },
+  {
+    "skill": "IPv4",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "IPv6",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Kafka",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 2,
+    "median_payment_year": 73750.0
+  },
+  {
+    "skill": "Kotlin",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Künstliche Intelligenz",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 1,
+    "median_payment_year": 79476.8
+  },
+  {
+    "skill": "LTE",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "MATLAB",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 1,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "MECM",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 1,
+    "median_payment_year": 61250.0
+  },
+  {
+    "skill": "MM",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 3,
+    "median_payment_year": 85000.0
+  },
+  {
+    "skill": "MS Project",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 3,
+    "median_payment_year": 67500.0
+  },
+  {
+    "skill": "Microsoft Dynamics",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 4,
+    "median_payment_year": 72000.0
+  },
+  {
+    "skill": "MongoDB",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 1,
+    "median_payment_year": 52500.0
+  },
+  {
+    "skill": "NAF",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Netzwerk",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "NoSQL",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "OData",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 2,
+    "median_payment_year": 50980.8
+  },
+  {
+    "skill": "OSCP",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "OpenStack",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 2,
+    "median_payment_year": 37500.0025
+  },
+  {
+    "skill": "PIM-Systemen",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 1,
+    "median_payment_year": 52500.0
+  },
+  {
+    "skill": "Power Platform",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Retrieval-Augmented Generation",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 2,
+    "median_payment_year": 69640.0
+  },
+  {
+    "skill": "SAP HCM",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 3,
+    "median_payment_year": 81033.22
+  },
+  {
+    "skill": "SEW",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 1,
+    "median_payment_year": 72000.0
+  },
+  {
+    "skill": "Sophos",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Spring",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 2,
+    "median_payment_year": 82075.0
+  },
+  {
+    "skill": "TISAX",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 2,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "UHF",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "UML",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 1,
+    "median_payment_year": 48000.5
+  },
+  {
+    "skill": "VBA",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 1,
+    "median_payment_year": 63000.0
+  },
+  {
+    "skill": "VHF",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Veeam Backup",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 2,
+    "median_payment_year": 53750.0
+  },
+  {
+    "skill": "XML",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 1,
+    "median_payment_year": 101000.0
+  },
+  {
+    "skill": "agile Methoden",
+    "job_count": 6,
+    "job_share": 0.004,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": ".NET Core",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 50980.8
+  },
+  {
+    "skill": "AI-Agenten",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Airflow",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 73750.0
+  },
+  {
+    "skill": "Azure Data Factory",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 87500.0
+  },
+  {
+    "skill": "BPMN",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 3,
+    "median_payment_year": 62500.0
+  },
+  {
+    "skill": "Backup- und Recovery-Lösungen",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "CAN",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "CISSP",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Containerisierung",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Copilot Studio",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "Cursor",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 67000.0
+  },
+  {
+    "skill": "DORA",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 94150.0
+  },
+  {
+    "skill": "Debian",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 43000.0
+  },
+  {
+    "skill": "Deep Learning",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Dynamics 365",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 67500.0
+  },
+  {
+    "skill": "Embedded Linux",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Exchange Server",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 47500.0
+  },
+  {
+    "skill": "GPU",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 79476.8
+  },
+  {
+    "skill": "GenAI",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Generative AI",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Go",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 43000.0
+  },
+  {
+    "skill": "GraphQL",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 59352.865
+  },
+  {
+    "skill": "HPE Aruba",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 62500.0
+  },
+  {
+    "skill": "HTML5",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 66560.0
+  },
+  {
+    "skill": "Hadoop",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "IBM DOORS",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "IEC 61131-3",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 67500.0
+  },
+  {
+    "skill": "IP-Adressierung",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "IoT",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 3,
+    "median_payment_year": 62500.0
+  },
+  {
+    "skill": "Knowledge Graphs",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "LlamaIndex",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 67500.0
+  },
+  {
+    "skill": "MDM",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "MQTT",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 65000.0
+  },
+  {
+    "skill": "MS Access",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 63000.0
+  },
+  {
+    "skill": "MS Exchange Server",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 3,
+    "median_payment_year": 52500.0
+  },
+  {
+    "skill": "Media Technik",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Microservices",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Microsoft Dynamics 365 Business Central",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 65000.0
+  },
+  {
+    "skill": "Microsoft Fabric",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 76500.0
+  },
+  {
+    "skill": "Microsoft SCCM",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 4,
+    "median_payment_year": 36000.0
+  },
+  {
+    "skill": "Netzwerke",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 51352.865
+  },
+  {
+    "skill": "Nexus",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "OTRS",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 4,
+    "median_payment_year": 53500.0
+  },
+  {
+    "skill": "Observability",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 97500.0
+  },
+  {
+    "skill": "OpenCV",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 62500.0
+  },
+  {
+    "skill": "PCS7",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Patch-Management",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 45000.0
+  },
+  {
+    "skill": "Pega",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 97500.0
+  },
+  {
+    "skill": "Peripheriegeräte",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Problem Management",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 3,
+    "median_payment_year": 65000.0
+  },
+  {
+    "skill": "QGIS",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Robot Framework",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 4,
+    "median_payment_year": 61010.0
+  },
+  {
+    "skill": "SAFe",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "SAP Analytics Cloud",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 90000.0
+  },
+  {
+    "skill": "SAP BTP",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "SAP EWM",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 99200.0
+  },
+  {
+    "skill": "SAP R/3",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 62500.0
+  },
+  {
+    "skill": "SCADA",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 65000.0
+  },
+  {
+    "skill": "SQL-Datenbanken",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "SUSE",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Scala",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 65000.0
+  },
+  {
+    "skill": "Security by Design",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 3,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "Server",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 52000.0
+  },
+  {
+    "skill": "Siemens S7/TIA",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Splunk",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 72500.0
+  },
+  {
+    "skill": "Switch",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 50500.0
+  },
+  {
+    "skill": "Symantec Endpoint Protection",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 61250.0
+  },
+  {
+    "skill": "TIA",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Teradata",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 76500.0
+  },
+  {
+    "skill": "Ticketsysteme",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 51226.5
+  },
+  {
+    "skill": "Ubuntu",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 43000.0
+  },
+  {
+    "skill": "Unix",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "V-Modell",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Vektordatenbanken",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 59000.0
+  },
+  {
+    "skill": "Vulnerability Management",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "Windows Client",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 1,
+    "median_payment_year": 42000.0
+  },
+  {
+    "skill": "Windows-Servern",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Zabbix",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 85000.0
+  },
+  {
+    "skill": "Zero Trust",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 2,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "automatisierte Tests",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "relationalen Datenbanken",
+    "job_count": 5,
+    "job_share": 0.0033,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "3CX",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "ABAP Objects",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 2,
+    "median_payment_year": 85000.0
+  },
+  {
+    "skill": "ADMBw",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "AL",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 2,
+    "median_payment_year": 65000.0
+  },
+  {
+    "skill": "ARIS",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Agentic Workflows",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 2,
+    "median_payment_year": 69640.0
+  },
+  {
+    "skill": "Apache",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Blazor",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 2,
+    "median_payment_year": 60780.0
+  },
+  {
+    "skill": "CCNA",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "CISM",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "CREST",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "CRTO",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Ceph",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Cisco Switches",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Citrix Cloud",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 2,
+    "median_payment_year": 98601.57
+  },
+  {
+    "skill": "Cloud Security",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 2,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "Cloud Services",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 82500.0
+  },
+  {
+    "skill": "Code Reviews",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Commvault",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 80500.0
+  },
+  {
+    "skill": "Compliance",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 76500.0
+  },
+  {
+    "skill": "Conditional Access",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 46500.0
+  },
+  {
+    "skill": "CrowdStrike",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "DOORS",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 2,
+    "median_payment_year": 72500.0
+  },
+  {
+    "skill": "Dataverse",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Datenpipelines",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 62500.0
+  },
+  {
+    "skill": "Datenplattformen",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 3,
+    "median_payment_year": 140000.0
+  },
+  {
+    "skill": "Dell",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 2,
+    "median_payment_year": 56750.0
+  },
+  {
+    "skill": "Delta Lake",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Druckerverwaltung",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "EDI",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 2,
+    "median_payment_year": 68750.0
+  },
+  {
+    "skill": "ELT",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "EtherCAT",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "FHIR",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Firewalling",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "GIAC GPEN",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Gemini",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "HL7",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Hardware",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 52000.0
+  },
+  {
+    "skill": "ISO 26262",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "ITSM",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "IaC",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Informatica",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 76500.0
+  },
+  {
+    "skill": "Instana",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "JUnit",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Jira-Xray",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "KIS",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 2,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "Keycloak",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 66560.0
+  },
+  {
+    "skill": "LLMOps",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Lancom",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 60550.0
+  },
+  {
+    "skill": "Lenovo",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 2,
+    "median_payment_year": 47000.0
+  },
+  {
+    "skill": "MS Azure Cloud",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "MariaDB",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Matrix42 Empirum",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 3,
+    "median_payment_year": 54828.8
+  },
+  {
+    "skill": "Maven",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 94150.0
+  },
+  {
+    "skill": "Messaging",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 4,
+    "median_payment_year": 140000.0
+  },
+  {
+    "skill": "Modbus",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "NAS",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 47000.0
+  },
+  {
+    "skill": "NET",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 52500.0
+  },
+  {
+    "skill": "NETapp",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 80500.0
+  },
+  {
+    "skill": "NETbackup",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 80500.0
+  },
+  {
+    "skill": "NLP",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Netzwerktechnologien",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 42000.0
+  },
+  {
+    "skill": "NumPy",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 2,
+    "median_payment_year": 62500.0
+  },
+  {
+    "skill": "Nutanix",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "OCI",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "OSWE",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Office Applikationen",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "PC",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 52000.0
+  },
+  {
+    "skill": "PDM",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 3,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "PROFIBUS",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 65000.0
+  },
+  {
+    "skill": "Palo Alto",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 60550.0
+  },
+  {
+    "skill": "Penetration Testing",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 2,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "Perl",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Planner",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Polarion",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 2,
+    "median_payment_year": 72500.0
+  },
+  {
+    "skill": "Prompting",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 2,
+    "median_payment_year": 69640.0
+  },
+  {
+    "skill": "Qlik Sense",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 67500.0
+  },
+  {
+    "skill": "RAG-Architekturen",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 59000.0
+  },
+  {
+    "skill": "RHEL",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 43000.0
+  },
+  {
+    "skill": "RTP",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Red Hat Enterprise Linux",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Rockwell",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "S3",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "SAN",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "SAP BW",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "SAP Business AI",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "SAP Datasphere",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "SAP ECC",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "SAP ERP",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 85000.0
+  },
+  {
+    "skill": "SAP SuccessFactors",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 81033.22
+  },
+  {
+    "skill": "SAP for Utilities",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "SOAP",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 2,
+    "median_payment_year": 50980.8
+  },
+  {
+    "skill": "SOAR",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Schnittstellen",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Softwareverteilung",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "Squish",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 4,
+    "median_payment_year": 61010.0
+  },
+  {
+    "skill": "Teamcenter",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 4,
+    "median_payment_year": 88750.0
+  },
+  {
+    "skill": "Ubiquiti UniFi",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "VB.NET",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 2,
+    "median_payment_year": 60780.0
+  },
+  {
+    "skill": "VHDL",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "Virtualisierungstechnologien",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 63500.0
+  },
+  {
+    "skill": "WinCC Unified",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "WinCC flexible",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Windows Server 2019",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 4,
+    "median_payment_year": 36000.0
+  },
+  {
+    "skill": "XDR",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 2,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "Yocto",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "vCenter",
+    "job_count": 4,
+    "job_share": 0.0026,
+    "jobs_with_payment": 1,
+    "median_payment_year": 52500.0
+  },
+  {
+    "skill": ".NET Framework",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "ABB",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "API-Management",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 94150.0
+  },
+  {
+    "skill": "AUTOSAR",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "AWS Aurora",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Access Points",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Altium Designer",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 60000.0
+  },
+  {
+    "skill": "Apple",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "ArcGIS",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Aruba",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "AutoCAD",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Azure AI Services",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "Azure Databricks",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Azure Machine Learning",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "Azure Monitor",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 3,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "Azure-Grundlagen",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "B&R",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "BAIT",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "BPMN 2.0",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 43200.0
+  },
+  {
+    "skill": "Backend´s",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 97500.0
+  },
+  {
+    "skill": "Bacula",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 50000.0
+  },
+  {
+    "skill": "BigQuery",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 73750.0
+  },
+  {
+    "skill": "Boomi",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Buildroot",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "CAL",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 65000.0
+  },
+  {
+    "skill": "CMake",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "CO",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 85000.0
+  },
+  {
+    "skill": "Cassandra",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "CentOS",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 43000.0
+  },
+  {
+    "skill": "Citrix Netscaler Gateway",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 98601.57
+  },
+  {
+    "skill": "Cloud-/Hybridarchitekturen",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 3,
+    "median_payment_year": 140000.0
+  },
+  {
+    "skill": "Computer Vision",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Copilot Cowork",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "DFS",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "DO-178",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Data Lake",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Defender for Endpoint",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Deployment",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "DocuWare",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "ERP/SAP",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 3,
+    "median_payment_year": 140000.0
+  },
+  {
+    "skill": "ESXi",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 63500.0
+  },
+  {
+    "skill": "ETL/ELT",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Echtzeit-Linux",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 62500.0
+  },
+  {
+    "skill": "Elastic",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Emulation",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 62500.0
+  },
+  {
+    "skill": "Endpoint-Security",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Fiori",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 74000.0
+  },
+  {
+    "skill": "Flask",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 73750.0
+  },
+  {
+    "skill": "Forms",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Fortigate",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 69000.0
+  },
+  {
+    "skill": "GPOs",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "GRE",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "HMI",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 64000.0
+  },
+  {
+    "skill": "Helm",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "Hibernate",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Hornetsecurity",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "I2C",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "ICMP",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "IGEL",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "IPsec",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 65000.0
+  },
+  {
+    "skill": "ISTQB",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Icinga",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Identity & Access Management",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Informix",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "JBoss",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 94150.0
+  },
+  {
+    "skill": "JCL",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 54000.0
+  },
+  {
+    "skill": "Jira Service Management",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 38045.7525
+  },
+  {
+    "skill": "KEBA",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "KI-Tools",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "KUKA",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Kubeflow",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "L2TP",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "LabVIEW",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Laptop",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Leistungsmessgeräten",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Linux Kernel",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Linux-Server",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Lists",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "MATLAB/Simulink",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 72500.0
+  },
+  {
+    "skill": "MCP-Server",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 75750.0
+  },
+  {
+    "skill": "ML-Pipelines",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "MPLS",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "MS Betriebssystemen",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 75500.0
+  },
+  {
+    "skill": "MS-102",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Matrix42",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 52000.0
+  },
+  {
+    "skill": "Microsoft AD",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Microsoft Configuration Manager",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 61250.0
+  },
+  {
+    "skill": "Microsoft Dynamics Navision",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 65000.0
+  },
+  {
+    "skill": "Microsoft Infrastrukturen",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 97500.0
+  },
+  {
+    "skill": "Mikrocontroller",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 82586.0
+  },
+  {
+    "skill": "Mobile Devices",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Multi-Agenten-Systemen",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 69640.0
+  },
+  {
+    "skill": "NAC",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "NDR",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "NGINX",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "NIST CSF",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Nagios",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 85000.0
+  },
+  {
+    "skill": "Nessus",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 88000.0
+  },
+  {
+    "skill": "Networking",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "Netzwerkanalysatoren",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Netzwerkinfrastrukturen",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Netzwerkkomponenten",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Netzwerkprotokollen",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Netzwerksicherheit",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "Next.js",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 93912.0
+  },
+  {
+    "skill": "Notebook",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 22500.005
+  },
+  {
+    "skill": "O365",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "OZG",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 3,
+    "median_payment_year": 43200.0
+  },
+  {
+    "skill": "OneDrive for Business",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "OpenAI",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 65000.0
+  },
+  {
+    "skill": "OpenSource",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "OpenTelemetry",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 60780.0
+  },
+  {
+    "skill": "Oracle Datenbanken",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Oracle OCI",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Oracle OGG",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "PLC",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "PRTG",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Plattform Engineering",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 3,
+    "median_payment_year": 140000.0
+  },
+  {
+    "skill": "Playwright",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "PowerShell-Scripting",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 69000.0
+  },
+  {
+    "skill": "Prince2",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 3,
+    "median_payment_year": 81033.22
+  },
+  {
+    "skill": "Prompt Engineering",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Prozess- und Workflow-Orchestrierung",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 3,
+    "median_payment_year": 140000.0
+  },
+  {
+    "skill": "QML",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Qt 6",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Quarkus",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "RDP",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 55000.0
+  },
+  {
+    "skill": "REXX",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Ray",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Recovery",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 61750.0
+  },
+  {
+    "skill": "Remedy",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Remote Desktop Services",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 43000.0
+  },
+  {
+    "skill": "Remote-Support-Lösungen",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 3,
+    "median_payment_year": 54828.8
+  },
+  {
+    "skill": "Reporting",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "S/4HANA Cloud",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 3,
+    "median_payment_year": 85000.0
+  },
+  {
+    "skill": "S7",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 72000.0
+  },
+  {
+    "skill": "SAP C4C",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 52500.0
+  },
+  {
+    "skill": "SAP Commerce",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 52500.0
+  },
+  {
+    "skill": "SAP FI",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "SAP PP",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 85000.0
+  },
+  {
+    "skill": "SAP QM",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 99200.0
+  },
+  {
+    "skill": "SAP RISE",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 85000.0
+  },
+  {
+    "skill": "SAP TM",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "SD",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 85000.0
+  },
+  {
+    "skill": "SDWAN",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "SOC",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "SPARX EA",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "SPI",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Selenium",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Shell",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Shellscripting",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Siemens S7-1200",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "Signalgeneratoren",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Simulink",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Softwarearchitekturen",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 69640.0
+  },
+  {
+    "skill": "Spektrumanalysatoren",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Structured Text",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 67500.0
+  },
+  {
+    "skill": "SuccessFactors",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "SuccessFactors Employee Central",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 106516.61
+  },
+  {
+    "skill": "Svelte",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 75500.0
+  },
+  {
+    "skill": "Synology NAS",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "TFS",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "TLS",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 80000.0
+  },
+  {
+    "skill": "TMS",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 3,
+    "median_payment_year": 140000.0
+  },
+  {
+    "skill": "TSN",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 62500.0
+  },
+  {
+    "skill": "Telefonie",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 52000.0
+  },
+  {
+    "skill": "ThinClients",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "Tomcat",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Tool Calling",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "UAF DMM",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "UDP",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "UiPath",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Unix Scripte",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Virenschutz",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 52000.0
+  },
+  {
+    "skill": "Visio",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 65000.0
+  },
+  {
+    "skill": "Vue",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "WMS",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 3,
+    "median_payment_year": 140000.0
+  },
+  {
+    "skill": "WS-CAD",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "Wazuh",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Web-Entwicklung",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 2,
+    "median_payment_year": 69640.0
+  },
+  {
+    "skill": "WebSockets",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Wireshark",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "Zertifikatsmanagement",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "agentische Systeme",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "baramundi",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "dbt Cloud",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "eBusiness",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 52500.0
+  },
+  {
+    "skill": "eventbasierter Integration",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 3,
+    "median_payment_year": 140000.0
+  },
+  {
+    "skill": "gRPC",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "generative KI",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 64000.0
+  },
+  {
+    "skill": "pandas",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "scikit-learn",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 1,
+    "median_payment_year": 70000.0
+  },
+  {
+    "skill": "semantischen Modellen",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 3,
+    "median_payment_year": 140000.0
+  },
+  {
+    "skill": "vLLM",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 0,
+    "median_payment_year": null
+  },
+  {
+    "skill": "verteilten Systemen",
+    "job_count": 3,
+    "job_share": 0.002,
+    "jobs_with_payment": 3,
+    "median_payment_year": 140000.0
+  }
+]

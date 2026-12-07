@@ -25,15 +25,15 @@ data/parsed_data/
 
 # jupyter & Data Scince EDA
 .ipynb_checkpoints/
-notebooks/EDA_data_science/assets/*.png
-!notebooks/EDA_data_science/assets/example_for_readme.png
-notebooks/EDA_data_science/linkedin_photos/
+eda/data_science_v1/assets/*.png
+!eda/data_science_v1/assets/example_for_readme.png
+eda/data_science_v1/linkedin_photos/
 playground.ipynb
 
 CLAUDE.md
 TODO.md
 
-data/
+/data/
 
 src/transformation/dbt/target/
 src/transformation/dbt/logs/

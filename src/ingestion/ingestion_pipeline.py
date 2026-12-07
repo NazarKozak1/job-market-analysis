@@ -1,9 +1,18 @@
 # src/ingestion/ingestion_pipeline.py
+from pathlib import Path
+import logging
+import os
+
+# dlt looks for .dlt/config.toml and secrets.toml in the CURRENT working directory;
+# point it to this folder so the pipeline also works when launched from the project root.
+INGESTION_DIR = Path(__file__).resolve().parent
+os.environ.setdefault("DLT_PROJECT_DIR", str(INGESTION_DIR))
+
+import dlt
+
+from src.config import DATA_DIR
 from src.ingestion.ba import ba
 from src.utils import setup_logging
-from src.config import DATA_DIR
-import logging
-import dlt
 
 logger = logging.getLogger(__name__)
 
