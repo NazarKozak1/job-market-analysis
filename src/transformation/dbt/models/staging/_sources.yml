@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: jobs
+      - name: jobs_details_extended
+      - name: jobs_details_extended__stellenlokationen
+      - name: _dlt_loads
+
+  # written by Python (src/transformation/extraction and normalisation), not by dlt
+  - name: extraction
+    schema: extraction
+    tables:
+      - name: raw_skills
+
+  - name: normalisation
+    schema: normalisation
+    tables:
+      - name: skill_map

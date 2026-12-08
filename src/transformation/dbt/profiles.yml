@@ -1,0 +1,9 @@
+job_market:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      # relative paths resolve from the current working directory, so transformation_pipeline.py
+      # passes an absolute path via DBT_DUCKDB_PATH; the default works when running dbt from this folder
+      path: "{{ env_var('DBT_DUCKDB_PATH', '../../../data/jobs.duckdb') }}"
+      schema: main

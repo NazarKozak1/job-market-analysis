@@ -1,120 +1,131 @@
-# Job Market Analysis Tool: Universal ETL & NLP Pipeline
+# IT Jobs in Bavaria: an ELT pipeline with LLM skill extraction
 
-## System Overview
-This project is a scalable, modular ETL engine designed to analyze job market requirements for any given profession. While currently configured to monitor the Data Science domain, the architecture is universal: changing the target query triggers the system to scrape, process, and analyze a completely new set of vacancies without code refactoring.
+An end-to-end data pipeline that loads every full-time IT job posting in Bavaria from the German Federal
+Employment Agency (BA), extracts the required skills with a local LLM, and publishes the results as a
+static dashboard.
 
-The system solves the core problem of unstructured job data by combining modular scraping, local LLM-based entity extraction, and embedding-based semantic normalization.
+**Live dashboard:** [English](https://nazarkozak1.github.io/job-market-analysis/?lang=en) ·
+[Deutsch](https://nazarkozak1.github.io/job-market-analysis/?lang=de)
 
-## Technical Architecture
+[![Dashboard](docs/assets/dashboard.png)](https://nazarkozak1.github.io/job-market-analysis/?lang=en)
 
-### Modular Data Collection (`src/collectors/`)
-The ingestion layer follows an extensible object-oriented design. Each job board (Djinni, Jooble, RemoteOK) is implemented as a separate collector class that inherits from a shared `BaseCollector`.
+| | |
+| :--- | :--- |
+| Job postings | ~4,000 per run, from 4 IT occupational fields (*Berufsfelder*, KldB 2010 group 43) |
+| Skills | ~6,900 raw LLM skill names merged into ~5,800 canonical skills |
+| Cost to run | €0: public API, local models, DuckDB, GitHub Pages |
 
-The `BaseCollector` centralizes structured logging and local caching, ensuring consistent behavior across sources and simplifying the addition of new data providers.
+## Architecture
 
-### Semantic Processing Engine (`src/data_transformers/`)
-The transformation module converts raw, unstructured data into a standardized format through a specialized pipeline:
-- **Entity Extraction** (`extract.py`): Utilizes local LLM (Ollama) to parse job descriptions and identify hard skills, seniority levels, and domain-specific requirements.
-    - *Example Input:* `"Python, AWS, SQL and 5+ years exp"` <br> *Result:* `{"skills": ["Python", "AWS", "SQL"], "min_years": 5, "seniority": "Unknown"}`
- 
-- **Context Injection and Embedding** (`normalize.py`): Prior to vectorization, raw entities are enriched with a semantic prefix (e.g.,  ```technical skill: [skill_name]```). This "Context Injection" forces the embedding model to interpret terms within a professional domain, significantly improving clustering quality for short or ambiguous strings.
-- **Greedy Clustering** (`normalize.py`): Utilizes a greedy clustering algorithm based on cosine similarity thresholds to merge variations of skills and requirements into canonical entities, ensuring data consistency and removing redundancy.
-    - *Example Input:* `["Python", "Python 3", "python programming"]` <br> *Result:* `["Python"]`
-
-- **String Preprocessing** (`preprocess.py`): Performs initial data cleaning and utilizes SequenceMatcher for fuzzy string matching, providing an additional layer of validation and noise reduction before the vectorization stage.
-    - *Example:* `"Looking for Python Dev..."` ≈ `"We're looking for Python Dev..."`(Fuzzy Match: 0.92)
-
-### Pipeline Structure 
 ```mermaid
 flowchart LR
-    A[Scrapers] --> Processing
-    
-    subgraph Processing
-        direction TB
-        C1[Cleaning] ~~~ C2[Deduplicating] ~~~ C3[LLM Extraction]
-    end
-    
-    subgraph Normalization
-        direction TB
-        D1[Embeddings] ~~~ D2[Greedy Clustering]
-    end
-
-    Processing --> Normalization
-    Normalization --> H[EDA]
+    API[BA Jobsuche API] -->|dlt, SCD2| RAW[(DuckDB<br/>raw)]
+    RAW -->|dbt| MARTS[staging → intermediate → marts]
+    MARTS -->|job descriptions| LLM[LLM extraction<br/>Ollama qwen3]
+    LLM --> NORM[Skill normalisation<br/>bge-m3 embeddings]
+    NORM -->|dbt| SKILLS[skill marts]
+    SKILLS --> JSON[static JSON export]
+    JSON --> WEB[D3 dashboard<br/>GitHub Pages]
 ```
 
-<br>
+One command runs the pipeline: `python -m src.main`. It runs ingestion, then dbt, extraction,
+normalisation, dbt again, and finally the export.
 
-### Pipeline Performance Metrics
-Performance indicators based on the latest analysis of ~475 Data Scientist vacancies (Feb 2026):
+## Pipeline metrics
 
-| Metric | Value | Description |
+From the logs and database of the run on 8 Dec 2026, on a desktop with an NVIDIA RTX 2070 SUPER (8 GB GPU):
+
+| Stage | Volume | Time |
 | :--- | :--- | :--- |
-| **LLM Extraction Success** | **>99%** | Only 3 JSON decoding failures observed in 475 processed items |
-| **Noise Reduction** | **35%** | Reduction in low-frequency tokens via semantic normalization (EDA validated) |
-| **Processing Latency** | **~8 sec/job** | Average end-to-end processing time using local `mistral-nemo` (CPU/GPU hybrid) |
-| **Deduplication Rate** | **~5%** | Redundant listings identified via Fuzzy String Matching (Threshold > 0.9) |
+| Ingestion (dlt) | 4 searches, details for ~3,300 new postings | 4.7 min; 33 s on a rerun with nothing new |
+| dbt | 10 models, built twice per run | ~7 s per build |
+| LLM extraction | 3,989 postings, 25,800 skill mentions | median 3.1 s per posting (p90 5.5 s) |
+| Normalisation | 6,913 raw names → 5,808 canonical skills | 1.3 min (embeddings 57 s) |
+| Export | 5 JSON files, ~1 MB | < 1 s |
 
-<br>
+- **Extraction success rate:** 99.3% (28 of 3,989 postings failed and are retried on the next run).
+- **Incremental refresh:** ~1,100 new postings were processed end to end in 1.5 h; already extracted
+  postings are skipped.
+- **History:** 11 loads since 30 Nov 2026 produced 8,527 SCD2 versions of 5,987 postings.
 
-## Analytics & Case Studies
-Below is the current repository of research generated by the pipeline.
+## Engineering decisions
 
-<div align="center">
+- **Incremental ingestion with history.** dlt loads search results as SCD2, so closed or changed postings
+  keep their history. Job details are fetched only for new or changed postings (tracked in dlt state).
+- **Layered dbt models.** Staging renames and types the raw API data. The intermediate layer filters to
+  full-time employment and a 30-day window anchored to the last load, so it never depends on the run date.
+  Marts serve the export.
+- **Idempotent, resumable LLM extraction.** Every result is keyed by job and an md5 hash of its description,
+  and each job is committed on its own. A crash loses at most one job. Reruns process only new or changed
+  descriptions and retry failures.
+- **Versioned prompts.** A run is identified by model + md5 of the prompt and the answer schema. Changing the
+  prompt starts a new run instead of mixing results. Ollama constrains the answer to a Pydantic JSON schema.
+- **Skill normalisation without a hand-made dictionary.** Skill names are embedded with `bge-m3`
+  (multilingual: German and English postings) and merged by cosine similarity. The 0.90 threshold was chosen
+  by inspecting merges: 0.85 already merged GitHub into GitLab. A small CSV of overrides handles the rest.
+- **Personal data stays local.** Job descriptions contain recruiter names and phone numbers. Only aggregates
+  and map points are exported; descriptions never leave the local database.
+- **No backend.** The dashboard is static HTML + D3 reading pre-computed JSON. It supports filtering by field,
+  English/German via `?lang=`, and fits on one screen.
 
-| Notebook | Target Domain | Data Scope | Collection Date |
-| :--- | :--- | :--- | :--- |
-| [EDA_data_science.ipynb](notebooks/EDA_data_science/EDA.ipynb) | Data Scientist | EU | 30 Jan 2026 |
+## Stack
 
-</div>
+| Layer | Tools |
+| :--- | :--- |
+| Ingestion | dlt (REST client, pagination, SCD2 merge) |
+| Storage | DuckDB |
+| Transformation | dbt-duckdb, SQL |
+| LLM | Ollama: `qwen3:30b-instruct` for extraction, `bge-m3` for embeddings; Pydantic for the schema |
+| Dashboard | D3.js, plain HTML/CSS, GitHub Pages |
+| Tooling | Python 3.13, uv |
 
-<br>
+## Run it locally
 
-### Example Output: Data Science Domain
+Requirements: [uv](https://docs.astral.sh/uv/) and [Ollama](https://ollama.com/). An 8 GB GPU is enough:
+`qwen3:30b-instruct` is a mixture-of-experts model (~3B active parameters), and Ollama keeps the part that
+doesn't fit in VRAM in system RAM.
 
-Demonstration of the pipeline's ability to identify engineering requirements within analytical roles.
-
-<br>
-
-<p align="center">
-  <img src="notebooks/EDA_data_science/assets/example_for_readme.png" width="1000">
-</p>
-
-## Usage & Scalability
-
-### 1. Prerequisites & Setup
-The project works with Python 3.11 and requires a local instance of Ollama.
-
-First, clone the repository and install dependencies:
-
-```Bash
+```bash
 git clone https://github.com/NazarKozak1/job-market-analysis.git
-pip install -r requirements.txt
-cp .env.example .env
+cd job-market-analysis
+uv sync
+cp src/ingestion/.dlt/secrets.toml.example src/ingestion/.dlt/secrets.toml   # public BA API key
+ollama pull qwen3:30b-instruct && ollama pull bge-m3
+
+uv run python -m src.main --mode new_sources   # first run: extract skills for all jobs
+uv run python -m src.main                       # later runs: only new or changed jobs
 ```
 
-**Required External Services:**
+The region and occupational fields are set in `src/ingestion/.dlt/config.toml`. The dashboard data is written
+to `docs/data/`. To view it, run `python -m http.server` in `docs/`.
 
-1. **Ollama Model:** The pipeline uses `mistral-nemo` for entity extraction. Install Ollama and pull the model before running the script:
-
-```
-ollama pull mistral-nemo
-```
-
-2. **Jooble API:** You need an API key to scrape Jooble listings. Get it here: https://jooble.org/api/about. Once obtained, open the .env file and paste your key:
+## Repository layout
 
 ```
-JOOBLE_API_KEY=your_key_here
+src/
+  ingestion/        dlt source for the BA API + config
+  transformation/
+    dbt/            staging, intermediate, marts
+    extraction/     LLM skill extraction, prompts, run bookkeeping
+    normalisation/  embeddings, clustering, manual overrides
+  export/           marts -> JSON for the dashboard
+  main.py           full pipeline entry point
+docs/               dashboard (GitHub Pages) and its data
+eda/                archive: notebook from v1 of this project (scraped Data Scientist postings)
 ```
 
-### 2. Configuration
+## Limitations
 
-To analyze a different role (e.g., switch from "Data Scientist" to "Python Developer"), simply open `src/main.py` and change the `SEARCH_QUERY` variable. The system will automatically adapt the scraping logic and NLP extraction to the new domain.
+- Salary is stated in only ~20% of postings, so salary figures are shown only for skills with
+  at least 12 stated salaries.
+- 1–2% of descriptions make the model repeat itself until the token limit. These postings are marked as
+  failed and retried on the next run.
+- About 20% of postings yield no skills: the model found no technical requirements in their descriptions.
+- Remote work is not stated in ~95% of postings, so the remote share is a lower bound.
 
-### 3. Execution
-Run the full ETL cycle:
-```
-python src/main.py
-```
+## Data and license
 
-**Note:** Due to aggressive anti-bot mechanisms on Jooble, the scraping process is designed as semi-automated. It requires occasional manual CAPTCHA resolution to authorize the session.
+Job data: [Bundesagentur für Arbeit, Jobsuche API](https://jobsuche.api.bund.dev/). The data remains subject
+to the BA's terms; this repository publishes only aggregates.
+
+Code: [MIT](LICENSE).

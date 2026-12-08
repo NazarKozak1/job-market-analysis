@@ -1,0 +1,9 @@
+name: job_market
+version: "1.0"
+profile: job_market
+
+models:
+  job_market:
+    +materialized: table
+    staging:
+      +materialized: view

@@ -1,0 +1,387 @@
+{
+  "all": [
+    {
+      "occupation": "Fachinformatiker/in - Systemintegration",
+      "job_count": 507,
+      "job_share": 0.1271
+    },
+    {
+      "occupation": "Informatiker/in",
+      "job_count": 465,
+      "job_share": 0.1166
+    },
+    {
+      "occupation": "Softwareentwickler/in",
+      "job_count": 390,
+      "job_share": 0.0978
+    },
+    {
+      "occupation": "IT-Systemadministrator/in",
+      "job_count": 215,
+      "job_share": 0.0539
+    },
+    {
+      "occupation": "ERP-Berater/in - ERP-Consultant",
+      "job_count": 176,
+      "job_share": 0.0441
+    },
+    {
+      "occupation": "IT-Administrator/in",
+      "job_count": 170,
+      "job_share": 0.0426
+    },
+    {
+      "occupation": "IT-Berater/in",
+      "job_count": 165,
+      "job_share": 0.0414
+    },
+    {
+      "occupation": "Wirtschaftsinformatiker/in (Hochschule)",
+      "job_count": 128,
+      "job_share": 0.0321
+    },
+    {
+      "occupation": "Software-Architect",
+      "job_count": 80,
+      "job_share": 0.0201
+    },
+    {
+      "occupation": "Fachinformatiker/in - Anwendungsentwicklung",
+      "job_count": 72,
+      "job_share": 0.018
+    },
+    {
+      "occupation": "Cyber-Security-Consultant",
+      "job_count": 69,
+      "job_share": 0.0173
+    },
+    {
+      "occupation": "IT-Manager/in",
+      "job_count": 63,
+      "job_share": 0.0158
+    },
+    {
+      "occupation": "SPS-Fachkraft",
+      "job_count": 59,
+      "job_share": 0.0148
+    },
+    {
+      "occupation": "Data Engineer",
+      "job_count": 53,
+      "job_share": 0.0133
+    },
+    {
+      "occupation": "DevOps Engineer",
+      "job_count": 52,
+      "job_share": 0.013
+    }
+  ],
+  "Informatik": [
+    {
+      "occupation": "Fachinformatiker/in - Systemintegration",
+      "job_count": 507,
+      "job_share": 0.325
+    },
+    {
+      "occupation": "Informatiker/in",
+      "job_count": 465,
+      "job_share": 0.2981
+    },
+    {
+      "occupation": "Wirtschaftsinformatiker/in (Hochschule)",
+      "job_count": 128,
+      "job_share": 0.0821
+    },
+    {
+      "occupation": "SPS-Fachkraft",
+      "job_count": 59,
+      "job_share": 0.0378
+    },
+    {
+      "occupation": "Data Engineer",
+      "job_count": 53,
+      "job_share": 0.034
+    },
+    {
+      "occupation": "Data Scientist",
+      "job_count": 39,
+      "job_share": 0.025
+    },
+    {
+      "occupation": "KI-Engineer",
+      "job_count": 28,
+      "job_share": 0.0179
+    },
+    {
+      "occupation": "Embedded-Systems-Entwickler/in",
+      "job_count": 25,
+      "job_share": 0.016
+    },
+    {
+      "occupation": "SPS-Ingenieur/in",
+      "job_count": 20,
+      "job_share": 0.0128
+    },
+    {
+      "occupation": "Business-Intelligence-Consultant",
+      "job_count": 18,
+      "job_share": 0.0115
+    },
+    {
+      "occupation": "ERP-Organisator/in",
+      "job_count": 16,
+      "job_share": 0.0103
+    },
+    {
+      "occupation": "Informatiker/in (Weiterbildung)",
+      "job_count": 15,
+      "job_share": 0.0096
+    },
+    {
+      "occupation": "Ingenieurinformatiker/in",
+      "job_count": 14,
+      "job_share": 0.009
+    },
+    {
+      "occupation": "Ingenieur/in - Technische Informatik",
+      "job_count": 12,
+      "job_share": 0.0077
+    },
+    {
+      "occupation": "Kaufmann/-frau - Digitalisierungsmanagement",
+      "job_count": 12,
+      "job_share": 0.0077
+    }
+  ],
+  "Softwareentwicklung und Programmierung": [
+    {
+      "occupation": "Softwareentwickler/in",
+      "job_count": 390,
+      "job_share": 0.5111
+    },
+    {
+      "occupation": "Software-Architect",
+      "job_count": 80,
+      "job_share": 0.1048
+    },
+    {
+      "occupation": "Fachinformatiker/in - Anwendungsentwicklung",
+      "job_count": 72,
+      "job_share": 0.0944
+    },
+    {
+      "occupation": "ERP-Anwendungsentwickler/in",
+      "job_count": 46,
+      "job_share": 0.0603
+    },
+    {
+      "occupation": "Cloud-Architect",
+      "job_count": 40,
+      "job_share": 0.0524
+    },
+    {
+      "occupation": "Fullstack-Entwickler/in",
+      "job_count": 29,
+      "job_share": 0.038
+    },
+    {
+      "occupation": "Anwendungsprogrammierer/in",
+      "job_count": 23,
+      "job_share": 0.0301
+    },
+    {
+      "occupation": "IT-Lösungsentwickler/in",
+      "job_count": 23,
+      "job_share": 0.0301
+    },
+    {
+      "occupation": "Backend-Entwickler/in",
+      "job_count": 16,
+      "job_share": 0.021
+    },
+    {
+      "occupation": "Frontend-Entwickler/in",
+      "job_count": 9,
+      "job_share": 0.0118
+    },
+    {
+      "occupation": "Leiter/in - Softwareentwicklung",
+      "job_count": 8,
+      "job_share": 0.0105
+    },
+    {
+      "occupation": "Mathematisch-technische/r Softwareentwickler/in",
+      "job_count": 5,
+      "job_share": 0.0066
+    },
+    {
+      "occupation": "Mobile Developer",
+      "job_count": 5,
+      "job_share": 0.0066
+    },
+    {
+      "occupation": "Systemprogrammierer/in",
+      "job_count": 5,
+      "job_share": 0.0066
+    },
+    {
+      "occupation": "Fachberater/in - Softwaretechniken",
+      "job_count": 3,
+      "job_share": 0.0039
+    }
+  ],
+  "IT-Netzwerktechnik, -Administration, -Organisation": [
+    {
+      "occupation": "IT-Systemadministrator/in",
+      "job_count": 215,
+      "job_share": 0.2073
+    },
+    {
+      "occupation": "IT-Administrator/in",
+      "job_count": 170,
+      "job_share": 0.1639
+    },
+    {
+      "occupation": "Cyber-Security-Consultant",
+      "job_count": 69,
+      "job_share": 0.0665
+    },
+    {
+      "occupation": "IT-Manager/in",
+      "job_count": 63,
+      "job_share": 0.0608
+    },
+    {
+      "occupation": "DevOps Engineer",
+      "job_count": 52,
+      "job_share": 0.0501
+    },
+    {
+      "occupation": "Netzwerkadministrator/in",
+      "job_count": 49,
+      "job_share": 0.0473
+    },
+    {
+      "occupation": "IT-Projektleiter/in (Weiterbildung/Ausbildung)",
+      "job_count": 45,
+      "job_share": 0.0434
+    },
+    {
+      "occupation": "IT-Projektkoordinator/in",
+      "job_count": 37,
+      "job_share": 0.0357
+    },
+    {
+      "occupation": "Data-Analyst/in",
+      "job_count": 32,
+      "job_share": 0.0309
+    },
+    {
+      "occupation": "IT-Sicherheitskoordinator/in",
+      "job_count": 27,
+      "job_share": 0.026
+    },
+    {
+      "occupation": "IT-Tester/in",
+      "job_count": 27,
+      "job_share": 0.026
+    },
+    {
+      "occupation": "IT-Service-Delivery-Manager/in",
+      "job_count": 26,
+      "job_share": 0.0251
+    },
+    {
+      "occupation": "Anwendungssystemadministrator/in",
+      "job_count": 21,
+      "job_share": 0.0203
+    },
+    {
+      "occupation": "Informationssicherheitsbeauftragte/r",
+      "job_count": 17,
+      "job_share": 0.0164
+    },
+    {
+      "occupation": "Leiter/in - IT",
+      "job_count": 12,
+      "job_share": 0.0116
+    }
+  ],
+  "IT-Systemanalyse, -Anwendungsberatung und -Vertrieb": [
+    {
+      "occupation": "ERP-Berater/in - ERP-Consultant",
+      "job_count": 176,
+      "job_share": 0.2798
+    },
+    {
+      "occupation": "IT-Berater/in",
+      "job_count": 165,
+      "job_share": 0.2623
+    },
+    {
+      "occupation": "First-Level-Supporter/in",
+      "job_count": 49,
+      "job_share": 0.0779
+    },
+    {
+      "occupation": "IT-Kundenbetreuer/in",
+      "job_count": 45,
+      "job_share": 0.0715
+    },
+    {
+      "occupation": "Second-Level-Supporter/in",
+      "job_count": 23,
+      "job_share": 0.0366
+    },
+    {
+      "occupation": "IT-Vertriebsbeauftragte/r",
+      "job_count": 22,
+      "job_share": 0.035
+    },
+    {
+      "occupation": "Anwendungsberater/in",
+      "job_count": 20,
+      "job_share": 0.0318
+    },
+    {
+      "occupation": "ERP-Systembetreuer/in",
+      "job_count": 20,
+      "job_share": 0.0318
+    },
+    {
+      "occupation": "IT-System-Kaufmann/-frau",
+      "job_count": 16,
+      "job_share": 0.0254
+    },
+    {
+      "occupation": "Wirtschaftsinformatiker/in - IT-Systeme",
+      "job_count": 16,
+      "job_share": 0.0254
+    },
+    {
+      "occupation": "Anwendungssystemberater/in",
+      "job_count": 14,
+      "job_share": 0.0223
+    },
+    {
+      "occupation": "Kaufmann/-frau - IT-System-Management",
+      "job_count": 12,
+      "job_share": 0.0191
+    },
+    {
+      "occupation": "Cloud-Consultant",
+      "job_count": 11,
+      "job_share": 0.0175
+    },
+    {
+      "occupation": "IT-Produktkoordinator/in",
+      "job_count": 11,
+      "job_share": 0.0175
+    },
+    {
+      "occupation": "CRM-Consultant",
+      "job_count": 10,
+      "job_share": 0.0159
+    }
+  ]
+}

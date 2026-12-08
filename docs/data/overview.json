@@ -1,0 +1,62 @@
+{
+  "all": {
+    "job_count": 3989,
+    "employer_count": 1352,
+    "remote_jobs": 47,
+    "hybrid_jobs": 154,
+    "remote_not_stated_jobs": 3788,
+    "work_agency_jobs": 852,
+    "jobs_with_payment": 794,
+    "median_payment_year": 65000.0,
+    "jobs_with_skills": 3152,
+    "avg_skills_per_job": 8.1
+  },
+  "Informatik": {
+    "job_count": 1560,
+    "employer_count": 662,
+    "remote_jobs": 13,
+    "hybrid_jobs": 51,
+    "remote_not_stated_jobs": 1496,
+    "work_agency_jobs": 423,
+    "jobs_with_payment": 296,
+    "median_payment_year": 61000.0,
+    "jobs_with_skills": 1228,
+    "avg_skills_per_job": 8.1
+  },
+  "Softwareentwicklung und Programmierung": {
+    "job_count": 763,
+    "employer_count": 406,
+    "remote_jobs": 13,
+    "hybrid_jobs": 50,
+    "remote_not_stated_jobs": 700,
+    "work_agency_jobs": 141,
+    "jobs_with_payment": 187,
+    "median_payment_year": 67500.0,
+    "jobs_with_skills": 682,
+    "avg_skills_per_job": 9.2
+  },
+  "IT-Netzwerktechnik, -Administration, -Organisation": {
+    "job_count": 1037,
+    "employer_count": 532,
+    "remote_jobs": 8,
+    "hybrid_jobs": 25,
+    "remote_not_stated_jobs": 1004,
+    "work_agency_jobs": 217,
+    "jobs_with_payment": 209,
+    "median_payment_year": 61193.600000000006,
+    "jobs_with_skills": 785,
+    "avg_skills_per_job": 8.1
+  },
+  "IT-Systemanalyse, -Anwendungsberatung und -Vertrieb": {
+    "job_count": 629,
+    "employer_count": 310,
+    "remote_jobs": 13,
+    "hybrid_jobs": 28,
+    "remote_not_stated_jobs": 588,
+    "work_agency_jobs": 71,
+    "jobs_with_payment": 102,
+    "median_payment_year": 72743.5,
+    "jobs_with_skills": 457,
+    "avg_skills_per_job": 6.6
+  }
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IT jobs in Bavaria</title>
+<meta name="description" content="Full-time IT job postings in Bavaria from the Federal Employment Agency: where they are, which skills they ask for and what they pay.">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<!-- static texts carry data-i18n keys; app.js fills them in the language from ?lang= (en by default) -->
+<div class="app">
+  <header class="top">
+    <div class="title">
+      <h1 data-i18n="title">IT jobs in Bavaria</h1>
+      <p class="muted" id="scope"></p>
+    </div>
+    <nav class="lang" id="lang" aria-label="Language"></nav>
+  </header>
+
+  <div class="filter-row">
+    <span class="filter-label" id="filter-label" data-i18n="field">Field</span>
+    <nav class="filter" id="filter" role="radiogroup" aria-labelledby="filter-label"></nav>
+  </div>
+
+  <section class="kpis" data-i18n-aria="kpis">
+    <article class="card kpi">
+      <h2 data-i18n="jobs">Job postings</h2>
+      <p class="big" id="k-jobs"></p>
+      <p class="small" id="k-employers"></p>
+    </article>
+    <article class="card kpi">
+      <h2><span data-i18n="salary">Median salary</span> <span class="muted" data-i18n="gross">· gross / year</span></h2>
+      <p class="big" id="k-salary"></p>
+      <div class="meter" aria-hidden="true"><span id="k-salary-bar"></span></div>
+      <p class="small" id="k-salary-note"></p>
+    </article>
+    <article class="card kpi">
+      <h2 data-i18n="remote">Remote or hybrid</h2>
+      <p class="big" id="k-remote"></p>
+      <div class="meter" aria-hidden="true"><span id="k-remote-bar"></span></div>
+      <p class="small" id="k-remote-note"></p>
+    </article>
+    <article class="card kpi">
+      <h2 data-i18n="agency">Via staffing agencies</h2>
+      <p class="big" id="k-agency"></p>
+      <div class="meter" aria-hidden="true"><span id="k-agency-bar"></span></div>
+      <p class="small" id="k-agency-note"></p>
+    </article>
+  </section>
+
+  <main class="main" id="main">
+    <aside class="side">
+      <section class="card list-card featured">
+        <h2 data-i18n="skills">Most requested skills</h2>
+        <p class="small" data-i18n="skillsSub">postings mentioning the skill · share of postings</p>
+        <ol class="bars" id="skills"></ol>
+      </section>
+      <section class="card list-card">
+        <h2 data-i18n="pay">Highest median salary</h2>
+        <p class="small" id="pay-sub"></p>
+        <ol class="pay" id="pay"></ol>
+      </section>
+    </aside>
+
+    <section class="card map-card" data-i18n-aria="mapCard">
+      <div class="map" id="map"></div>
+      <div class="overlay overlay-title">
+        <h2 data-i18n="where">Where the jobs are</h2>
+        <p class="small" data-i18n="whereSub">one circle per town · area = job locations</p>
+      </div>
+      <div class="overlay overlay-towns">
+        <h3 data-i18n="towns">Top 5 towns</h3>
+        <ol class="towns" id="town-list"></ol>
+        <p class="small" id="town-total"></p>
+      </div>
+    </section>
+
+    <section class="card list-card">
+      <h2 data-i18n="occupations">Top occupations</h2>
+      <p class="small" data-i18n="occupationsSub">Hauptberuf of the posting · share of postings</p>
+      <ol class="occ" id="occupations"></ol>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span id="foot-skills"></span>
+    <span><span data-i18n="source">Source:</span> <a id="src" target="_blank" rel="noopener"></a> · <a id="repo" target="_blank" rel="noopener" data-i18n="code">Code on GitHub</a></span>
+  </footer>
+</div>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+</body>
+</html>

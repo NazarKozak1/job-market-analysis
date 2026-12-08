@@ -1,0 +1,17 @@
+{
+  "source": "Bundesagentur für Arbeit – Jobsuche API",
+  "source_url": "https://jobsuche.api.bund.dev/",
+  "data_as_of": "2026-12-08T12:20:57.757629+01:00",
+  "generated_at": "2026-12-08T15:08:00.490172+00:00",
+  "scope": {
+    "region": "Bayern",
+    "job_field": [
+      "Informatik",
+      "Softwareentwicklung und Programmierung",
+      "IT-Netzwerktechnik, -Administration, -Organisation",
+      "IT-Systemanalyse, -Anwendungsberatung und -Vertrieb"
+    ],
+    "employment": "full-time employment (ARBEIT, Vollzeit)",
+    "period_days": 30
+  }
+}
