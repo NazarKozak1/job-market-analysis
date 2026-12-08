@@ -1,6 +1,5 @@
-# secrets
+# secrets: copy src/ingestion/.dlt/secrets.toml.example to secrets.toml
 .env
-!.env.example
 **/.dlt/secrets.toml
 
 # python
@@ -10,31 +9,28 @@ __pycache__/
 venv/
 env/
 
-# pycharm
+# IDE / OS
 .idea/
+.vscode/
+.DS_Store
+Thumbs.db
 
-# logs
+# local database and run logs (logs/ keeps only its own .gitignore)
+/data/
 logs/*.log
 
-# scrapers debug and raw data
-data/raw_html/
-data/raw_json/
+# dbt artefacts
+src/transformation/dbt/target/
+src/transformation/dbt/logs/
+src/transformation/dbt/.user.yml
 
-# scrapers cache
-data/parsed_data/
-
-# jupyter & Data Scince EDA
+# archived v1 EDA: only the README image is kept
 .ipynb_checkpoints/
 eda/data_science_v1/assets/*.png
 !eda/data_science_v1/assets/example_for_readme.png
 eda/data_science_v1/linkedin_photos/
-playground.ipynb
 
+# local notes and scratch
 CLAUDE.md
 TODO.md
-
-/data/
-
-src/transformation/dbt/target/
-src/transformation/dbt/logs/
-src/transformation/dbt/.user.yml
+playground.ipynb
