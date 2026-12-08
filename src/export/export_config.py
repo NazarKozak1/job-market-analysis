@@ -16,3 +16,7 @@ PERIOD_DAYS = 30
 
 # the long tail is invisible on charts and only bloats the file
 MIN_SKILL_JOBS = 3
+
+# overview/skills/occupations.json hold one entry per Berufsfeld plus this key for all fields together
+ALL_FIELDS_KEY = "all"
+TOP_OCCUPATIONS = 15

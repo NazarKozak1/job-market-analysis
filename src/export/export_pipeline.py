@@ -39,9 +39,10 @@ def _json_default(value: Any) -> Any:
     raise TypeError(f"Not JSON serialisable: {type(value).__name__}")
 
 
-def _write(name: str, data: Any) -> None:
+def _write(name: str, data: Any, compact: bool = False) -> None:
     path = cfg.EXPORT_DIR / name
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=2, default=_json_default), encoding="utf-8")
+    layout = {"separators": (",", ":")} if compact else {"indent": 2}   # compact for the big point list
+    path.write_text(json.dumps(data, ensure_ascii=False, default=_json_default, **layout), encoding="utf-8")
     logger.info(f"Exported {path.relative_to(cfg.EXPORT_DIR.parent.parent)}")
 
 
@@ -65,9 +66,14 @@ def build_meta(con: duckdb.DuckDBPyConnection) -> dict[str, Any]:
     }
 
 
-def build_overview(con: duckdb.DuckDBPyConnection) -> dict[str, Any]:
+def _field_filter(alias: str = "") -> str:
+    """WHERE condition for one Berufsfeld; the parameter is NULL for all fields together."""
+    return f"(CAST(? AS VARCHAR) IS NULL OR {alias}job_field = ?)"
+
+
+def build_overview(con: duckdb.DuckDBPyConnection, field: str | None) -> dict[str, Any]:
     """Headline numbers for the dashboard cards (counts; shares are job_count-based)."""
-    overview = _rows(con, """
+    overview = _rows(con, f"""
         SELECT
             count(*)                                                        AS job_count,
             -- employer_id is NULL for some jobs; fall back to the name to count them too
@@ -80,39 +86,81 @@ def build_overview(con: duckdb.DuckDBPyConnection) -> dict[str, Any]:
             count(payment_year)                                             AS jobs_with_payment,
             median(payment_year)                                            AS median_payment_year
         FROM main.marts_jobs
-    """)[0]
+        WHERE {_field_filter()}
+    """, [field, field])[0]
 
-    overview |= _rows(con, """
+    overview |= _rows(con, f"""
         SELECT
             count(*)                AS jobs_with_skills,
             round(avg(n_skills), 1) AS avg_skills_per_job
-        FROM (SELECT job_id, count(*) AS n_skills FROM main.int_job_skills GROUP BY job_id)
-    """)[0]
+        FROM (
+            SELECT s.job_id, count(*) AS n_skills
+            FROM main.int_job_skills s JOIN main.marts_jobs j ON j.job_id = s.job_id
+            WHERE {_field_filter("j.")}
+            GROUP BY s.job_id
+        )
+    """, [field, field])[0]
     return overview
 
 
-def build_skills(con: duckdb.DuckDBPyConnection) -> list[dict[str, Any]]:
-    return _rows(con, """
-        SELECT skill, job_count, job_share, jobs_with_payment, median_payment_year
-        FROM main.marts_clean_skills
-        WHERE job_count >= ?
+def build_skills(con: duckdb.DuckDBPyConnection, field: str | None) -> list[dict[str, Any]]:
+    # same numbers as marts_clean_skills, but per Berufsfeld; job_share is of the jobs in that field
+    return _rows(con, f"""
+        WITH jobs AS (SELECT * FROM main.marts_jobs WHERE {_field_filter()})
+        SELECT
+            s.canonical_skill                                       AS skill,
+            count(*)                                                AS job_count,
+            round(count(*) / (SELECT count(*) FROM jobs), 4)        AS job_share,
+            count(j.payment_year)                                   AS jobs_with_payment,
+            median(j.payment_year)                                  AS median_payment_year
+        FROM main.int_job_skills s JOIN jobs j ON j.job_id = s.job_id
+        GROUP BY s.canonical_skill
+        HAVING count(*) >= ?
         ORDER BY job_count DESC, skill
-    """, [cfg.MIN_SKILL_JOBS])
+    """, [field, field, cfg.MIN_SKILL_JOBS])
+
+
+def build_occupations(con: duckdb.DuckDBPyConnection, field: str | None) -> list[dict[str, Any]]:
+    """Most common Hauptberufe (BA occupation of the posting)."""
+    return _rows(con, f"""
+        WITH jobs AS (SELECT * FROM main.marts_jobs WHERE {_field_filter()})
+        SELECT
+            occupation,
+            count(*)                                                AS job_count,
+            round(count(*) / (SELECT count(*) FROM jobs), 4)        AS job_share
+        FROM jobs
+        WHERE occupation IS NOT NULL
+        GROUP BY occupation
+        ORDER BY job_count DESC, occupation
+        LIMIT ?
+    """, [field, field, cfg.TOP_OCCUPATIONS])
 
 
 def build_locations(con: duckdb.DuckDBPyConnection) -> list[dict[str, Any]]:
-    # map points only, no job_id: the static map needs nothing else
-    return _rows(con, "SELECT latitude, longitude, town FROM main.marts_locations ORDER BY town")
+    # map points only, no job_id: the static map needs nothing else; job_field lets the page filter them
+    return _rows(con, """
+        SELECT l.latitude, l.longitude, l.town, j.job_field
+        FROM main.marts_locations l JOIN main.marts_jobs j ON j.job_id = l.job_id
+        ORDER BY l.town
+    """)
+
+
+def by_field(con: duckdb.DuckDBPyConnection, fields: list[str], build) -> dict[str, Any]:
+    """{"all": ..., "<Berufsfeld>": ...} for every searched field."""
+    return {cfg.ALL_FIELDS_KEY: build(con, None)} | {f: build(con, f) for f in fields}
 
 
 def run_export(db_path: Path = DB_PATH) -> None:
     """Rewrites all JSON files in EXPORT_DIR from the current marts."""
     cfg.EXPORT_DIR.mkdir(parents=True, exist_ok=True)
     with duckdb.connect(str(db_path), read_only=True) as con:
-        _write("meta.json", build_meta(con))
-        _write("overview.json", build_overview(con))
-        _write("skills.json", build_skills(con))
-        _write("locations.json", build_locations(con))
+        meta = build_meta(con)
+        fields = meta["scope"]["job_field"]
+        _write("meta.json", meta)
+        _write("overview.json", by_field(con, fields, build_overview))
+        _write("skills.json", by_field(con, fields, build_skills))
+        _write("occupations.json", by_field(con, fields, build_occupations))
+        _write("locations.json", build_locations(con), compact=True)
 
 
 if __name__ == "__main__":
