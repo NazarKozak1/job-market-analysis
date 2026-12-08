@@ -1,0 +1,27 @@
+version: 2
+
+models:
+  - name: int_jobs
+    description: Current version of each full-time job posting, with salaries converted to a yearly amount.
+    columns:
+      - name: job_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: int_job_skills
+    description: One row per (job, canonical skill) for the current version of each job.
+    data_tests:
+      - unique:
+          column_name: "job_id || '|' || canonical_skill"
+    columns:
+      - name: job_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('marts_jobs')
+                field: job_id
+      - name: canonical_skill
+        data_tests:
+          - not_null

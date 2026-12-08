@@ -1,0 +1,54 @@
+version: 2
+
+models:
+  - name: marts_jobs
+    description: One row per current full-time job posting with a description.
+    columns:
+      - name: job_id
+        data_tests:
+          - unique
+          - not_null
+      - name: job_field
+        data_tests:
+          - not_null
+          - accepted_values:
+              # keep in sync with job_field in src/ingestion/.dlt/config.toml
+              arguments:
+                values:
+                  - Informatik
+                  - Softwareentwicklung und Programmierung
+                  - IT-Netzwerktechnik, -Administration, -Organisation
+                  - IT-Systemanalyse, -Anwendungsberatung und -Vertrieb
+      - name: job_description
+        data_tests:
+          - not_null
+      - name: payment_year
+        description: Yearly salary; NULL when the posting states none.
+
+  - name: marts_locations
+    description: One row per job location in Bavaria (a job can have several).
+    columns:
+      - name: job_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('int_jobs')
+                field: job_id
+      - name: latitude
+        data_tests:
+          - not_null
+      - name: longitude
+        data_tests:
+          - not_null
+
+  - name: marts_clean_skills
+    description: One row per canonical skill with job count and median salary.
+    columns:
+      - name: skill
+        data_tests:
+          - unique
+          - not_null
+      - name: job_count
+        data_tests:
+          - not_null

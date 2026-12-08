@@ -38,7 +38,7 @@ From the logs and database of the run on 8 Dec 2026, on a desktop with an NVIDIA
 | Stage | Volume | Time |
 | :--- | :--- | :--- |
 | Ingestion (dlt) | 4 searches, details for ~3,300 new postings | 4.7 min; 33 s on a rerun with nothing new |
-| dbt | 10 models, built twice per run | ~7 s per build |
+| dbt | 10 models and 28 data tests, built twice per run | ~7 s per build |
 | LLM extraction | 3,989 postings, 25,800 skill mentions | median 3.1 s per posting (p90 5.5 s) |
 | Normalisation | 6,913 raw names → 5,808 canonical skills | 1.3 min (embeddings 57 s) |
 | Export | 5 JSON files, ~1 MB | < 1 s |
@@ -54,7 +54,8 @@ From the logs and database of the run on 8 Dec 2026, on a desktop with an NVIDIA
   keep their history. Job details are fetched only for new or changed postings (tracked in dlt state).
 - **Layered dbt models.** Staging renames and types the raw API data. The intermediate layer filters to
   full-time employment and a 30-day window anchored to the last load, so it never depends on the run date.
-  Marts serve the export.
+  Marts serve the export. Data tests (unique and not-null keys, accepted job fields, relationships between
+  models) run inside `dbt build`, so a broken model stops the pipeline before anything is exported.
 - **Idempotent, resumable LLM extraction.** Every result is keyed by job and an md5 hash of its description,
   and each job is committed on its own. A crash loses at most one job. Reruns process only new or changed
   descriptions and retry failures.
