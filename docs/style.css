@@ -1,0 +1,199 @@
+/* One accent hue (blue) on a neutral palette; dark mode follows the OS setting.
+   All sizes in rem: the root size scales with the window width. */
+:root {
+  --page: #f4f4f3;
+  --surface: #ffffff;
+  --border: #e4e4e2;
+  --text: #1a1a1a;
+  --text-2: #555555;
+  --text-3: #6f6f6f;
+  --accent: #257de0;
+  --accent-soft: #9dc8f7;
+  --track: #ebebea;
+  --land: #f6f6f5;
+  --land-line: #b9b9b6;
+  --bubble-opacity: 0.5;
+  --side: clamp(320px, 22vw, 440px);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0e0e0e;
+    --surface: #191919;
+    --border: #2b2b2b;
+    --text: #ededed;
+    --text-2: #b0b0b0;
+    --text-3: #949494;
+    --accent: #338ced;
+    --accent-soft: #1b5fae;
+    --track: #2c2c2c;
+    --land: #1e1e1e;
+    --land-line: #5a5a5a;
+    --bubble-opacity: 0.65;
+    color-scheme: dark;
+  }
+}
+
+html { font-size: clamp(14px, 0.85vw, 18px); height: 100%; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  height: 100%;
+  background: var(--page);
+  color: var(--text);
+  font: 1rem/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+a { color: inherit; text-underline-offset: 2px; }
+a:hover { color: var(--accent); }
+.muted { color: var(--text-3); font-weight: 400; }
+.small { font-size: 0.875rem; color: var(--text-3); }
+
+/* ---------- one-screen grid ---------- */
+.app {
+  height: 100dvh;
+  overflow: hidden;
+  display: grid;
+  grid-template-rows: auto auto auto minmax(0, 1fr) auto;
+  gap: 0.75rem;
+  padding: 0.9rem 1.1rem 0.6rem;
+}
+.top { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem 1.5rem; flex-wrap: wrap; }
+.title { display: flex; align-items: baseline; gap: 0.25rem 1rem; flex-wrap: wrap; }
+.top h1 { font-size: 1.45rem; font-weight: 650; letter-spacing: -0.01em; }
+.top p { font-size: 0.95rem; }
+
+/* ---------- field filter: one segmented control, "All" first ---------- */
+/* ---------- field filter: a row of pills under the title, "All" first ---------- */
+.filter-row { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+.filter-label { color: var(--text-3); font-size: 0.95rem; }
+.filter { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.filter button {
+  font: inherit; font-size: 1rem; line-height: 1.2; color: var(--text);
+  background: var(--surface); border: 1px solid var(--border); border-radius: 999px;
+  padding: 0.45rem 0.9rem; cursor: pointer; white-space: nowrap;
+}
+.filter button .n { color: var(--text-3); margin-left: 0.4rem; }
+.filter button:hover { border-color: var(--accent); }
+.filter button[aria-checked="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.filter button[aria-checked="true"] .n { color: rgb(255 255 255 / 0.85); }
+.filter button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.main {
+  display: grid;
+  grid-template-columns: var(--side) minmax(0, 1fr) var(--side);
+  gap: 0.75rem;
+  min-height: 0;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  min-width: 0;
+  min-height: 0;
+}
+.card h2 { font-size: 1.05rem; font-weight: 500; }
+.card h3 { font-size: 1rem; font-weight: 500; }
+
+/* ---------- KPI strip ---------- */
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem; }
+.kpi { display: flex; flex-direction: column; justify-content: center; gap: 0.15rem; padding: 0.6rem 1rem; overflow: hidden; }
+.kpi h2 { color: var(--text-2); font-size: 0.95rem; }
+.kpi .big { font-size: 1.9rem; font-weight: 600; line-height: 1.1; letter-spacing: -0.02em; }
+.kpi .small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.meter { height: 0.45rem; border-radius: 0.25rem; background: var(--track); overflow: hidden; display: flex; margin: 0.15rem 0; }
+.meter span { display: block; height: 100%; background: var(--accent); border-radius: 0 0.25rem 0.25rem 0; }
+
+/* ---------- map ---------- */
+.map-card { position: relative; padding: 0; overflow: hidden; }
+.map { position: absolute; inset: 0; }
+.map svg { display: block; }
+.land { fill: var(--land); stroke: var(--land-line); stroke-width: 1; stroke-linejoin: round; }
+.bubble { fill: var(--accent); fill-opacity: var(--bubble-opacity); stroke: var(--surface); stroke-width: 1; cursor: default; }
+.bubble:hover { fill-opacity: 0.9; }
+.map-label {
+  font-size: 0.95rem; font-weight: 600; fill: var(--text);
+  paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round;
+  pointer-events: none;
+}
+.legend circle { fill: none; stroke: var(--text-3); stroke-width: 1; }
+.legend text { font-size: 0.875rem; fill: var(--text-3); }
+
+.overlay {
+  position: absolute;
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+}
+.overlay-title { top: 0.75rem; left: 1rem; border: 0; background: transparent; padding: 0; }
+.overlay-towns { right: 0.75rem; top: 0.75rem; min-width: 13rem; }  /* NE corner of the map is outside Bavaria */
+.towns { list-style: none; margin: 0.25rem 0; font-size: 1rem; }
+.towns li { display: flex; justify-content: space-between; gap: 1rem; }
+.towns li span:first-child::before { content: attr(data-rank) ". "; color: var(--text-3); }
+
+/* ---------- right column ---------- */
+.side { display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: 0.75rem; min-height: 0; }
+.list-card { display: flex; flex-direction: column; overflow: hidden; }
+.list-card > .small { margin: 0.1rem 0 0.5rem; }
+.bars, .pay { list-style: none; }
+.bars { flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; gap: 0.25rem; min-height: 0; }
+.bars li { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr) auto; align-items: center; gap: 0.6rem; font-size: 1rem; }
+.bars .name, .pay .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bars .track { height: 0.6rem; }
+.bars .fill { display: block; height: 100%; background: var(--accent); border-radius: 0 4px 4px 0; }
+.bars .val { color: var(--text-2); font-size: 0.875rem; text-align: right; }
+
+/* occupations: names are long, so the name sits above its bar */
+.occ { list-style: none; flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; gap: 0.2rem; min-height: 0; }
+.occ li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 0.6rem; align-items: center; font-size: 0.95rem; }
+.occ .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.occ .val { color: var(--text-2); font-size: 0.875rem; text-align: right; }
+.occ .track { grid-column: 1 / -1; height: 0.4rem; }
+.occ .fill { display: block; height: 100%; background: var(--accent); border-radius: 0 4px 4px 0; }
+.empty { color: var(--text-3); font-size: 0.875rem; }
+.pay li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 0.6rem; font-size: 1rem; padding: 0.25rem 0; border-top: 1px solid var(--border); }
+.pay li:first-child { border-top: 0; }
+.pay .amount { font-weight: 600; }
+.badge { font-size: 0.875rem; color: var(--text-3); border: 1px solid var(--border); border-radius: 999px; padding: 0 0.45rem; }
+
+/* ---------- footer ---------- */
+.foot { display: flex; justify-content: space-between; gap: 1rem; font-size: 0.875rem; color: var(--text-3); }
+
+/* ---------- tooltip ---------- */
+.tip {
+  position: fixed; z-index: 10; pointer-events: none;
+  background: var(--text); color: var(--surface);
+  border-radius: 6px; padding: 0.4rem 0.6rem; font-size: 0.875rem; max-width: 18rem;
+}
+.tip-title { font-weight: 600; }
+.tip[hidden] { display: none; }
+
+.error { grid-column: 1 / -1; align-self: center; justify-self: center; color: var(--text-2); }
+
+/* ---------- narrow screens: no one-screen layout, stack and scroll ---------- */
+@media (max-width: 900px) {
+  .app { height: auto; overflow: visible; }
+  .top { flex-direction: column; gap: 2px; }
+  .main { grid-template-columns: minmax(0, 1fr); }
+  .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .list-card { min-height: 24rem; }
+  .map-card { height: min(110vw, 640px); }
+  .side { grid-template-rows: none; }
+  .bars li { padding: 0.2rem 0; }
+  .foot { flex-direction: column; gap: 0.25rem; }
+}
+
+/* ---------- language switch (EN / DE), top right ---------- */
+.lang { display: flex; gap: 2px; padding: 2px; background: var(--track); border-radius: 6px; }
+.lang button {
+  font: inherit; font-size: 0.85rem; font-weight: 500; color: var(--text-2);
+  background: transparent; border: 0; border-radius: 4px; padding: 0.2rem 0.55rem; cursor: pointer;
+}
+.lang button:hover { color: var(--text); }
+.lang button[aria-pressed="true"] { background: var(--surface); color: var(--text); box-shadow: 0 1px 2px rgb(0 0 0 / 0.12); }
+.lang button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+/* the skills card is the point of the project: an accent border, same blue as the bars */
+.card.featured { border: 2px solid var(--accent); }
