@@ -6,6 +6,7 @@ select
 
     trim(coalesce(stellenangebots_titel, 'unknown'))  as job_title,       -- 15 NULL VALUES
     trim(stellenangebots_beschreibung)                as job_description, -- no null and '' values
+    hauptberuf                                        as occupation,      -- e.g. 'Fachinformatiker/in - Systemintegration'
 
     stellenangebotsart                                as employment_type,
     arbeitszeit_vollzeit   as is_full_day,

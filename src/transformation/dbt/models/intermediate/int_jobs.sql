@@ -10,6 +10,9 @@ select
     d.dlt_load_id,
     d.dlt_id,
 
+    j.job_field,
+    d.occupation,
+
     d.job_title,
     d.job_description,
 

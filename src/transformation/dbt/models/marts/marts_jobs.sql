@@ -4,6 +4,9 @@ select
     dlt_load_id,
     dlt_id,
 
+    job_field,
+    occupation,
+
     job_title,
     job_description,
 

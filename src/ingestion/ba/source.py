@@ -17,7 +17,7 @@ def ba(
         details_url: str = dlt.config.value,
         location: str = dlt.config.value,
         search_radius: int = dlt.config.value,
-        job_field: str = dlt.config.value,
+        job_field: list[str] = dlt.config.value,
         page_size: int = dlt.config.value,
         max_page: int = dlt.config.value,
 ):
@@ -44,14 +44,18 @@ def ba(
         write_disposition={"disposition": "merge", "strategy": "scd2"} # type: ignore
     )
     def jobs():
-        params = {
-            "wo": location,
-            "berufsfeld": job_field,
-            "size": page_size,
-            "umkreis": search_radius
-        }
-        for page in client.paginate("/jobs", params=params):
-            yield page
+        for field in job_field:
+            logger.info(f"Searching jobs in Berufsfeld '{field}'")
+            params = {
+                "wo": location,
+                "berufsfeld": field,
+                "size": page_size,
+                "umkreis": search_radius
+            }
+            for page in client.paginate("/jobs", params=params):
+                for job in page:
+                    job["berufsfeld"] = field  # the API doesn't return it; keep it to filter by field in dbt
+                yield page
 
     @dlt.transformer(
         data_from=jobs, # type: ignore

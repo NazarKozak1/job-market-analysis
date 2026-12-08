@@ -4,7 +4,14 @@ base_url = "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v6"
 details_url = "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/{}"
 location = "Bayern"
 search_radius = 0
-job_field = "Informatik" # todo add another search fields
+# Berufsfelder to search, one API search per field. These four make up the IT group 43 of KldB 2010;
+# they don't overlap (every job belongs to exactly one Berufsfeld), so no job is loaded twice.
+job_field = [
+    "Informatik",
+    "Softwareentwicklung und Programmierung",
+    "IT-Netzwerktechnik, -Administration, -Organisation",
+    "IT-Systemanalyse, -Anwendungsberatung und -Vertrieb",
+]
 page_size = 50
 max_page = 1000
 
