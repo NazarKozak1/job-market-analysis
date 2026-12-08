@@ -40,7 +40,7 @@ From the logs and database of the run on 8 Dec 2026, on a desktop with an NVIDIA
 | Ingestion (dlt) | 4 searches, details for ~3,300 new postings | 4.7 min; 33 s on a rerun with nothing new |
 | dbt | 10 models and 28 data tests, built twice per run | ~7 s per build |
 | LLM extraction | 3,989 postings, 25,800 skill mentions | median 3.1 s per posting (p90 5.5 s) |
-| Normalisation | 6,913 raw names → 5,808 canonical skills | 1.3 min (embeddings 57 s) |
+| Normalisation | 6,912 raw names → 5,788 canonical skills | 1.3 min (embeddings 57 s) |
 | Export | 5 JSON files, ~1 MB | < 1 s |
 
 - **Extraction success rate:** 99.3% (28 of 3,989 postings failed and are retried on the next run).
